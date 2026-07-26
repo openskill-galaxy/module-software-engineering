@@ -1,31 +1,63 @@
 [
   {
     "id": "mod-software-engineering-exam-1",
-    "slug": "final-exam",
-    "title": "软件工程与项目管理 核心期末综合自测",
-    "summary": "全面检验您对 软件工程与项目管理 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "软件工程 基础入门测评",
+    "summary": "覆盖过程模型、需求分类、用例图与 Scrum 基础等入门知识点，适合课程起步自测。",
     "difficulty": "easy",
     "questionIds": [
       "mod-software-engineering-q-1",
       "mod-software-engineering-q-2",
       "mod-software-engineering-q-3",
       "mod-software-engineering-q-4",
-      "mod-software-engineering-q-5",
-      "mod-software-engineering-q-6"
+      "mod-software-engineering-q-15",
+      "mod-software-engineering-q-19",
+      "mod-software-engineering-q-20",
+      "mod-software-engineering-q-23"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-software-engineering-exam-2",
-    "slug": "basic-exam",
-    "title": "软件工程与项目管理 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "软件工程 进阶强化训练",
+    "summary": "聚焦 UML 建模关系、内聚耦合、敏捷实践与项目管理铁三角等核心考点的强化练习。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-software-engineering-q-1",
-      "mod-software-engineering-q-2",
-      "mod-software-engineering-q-3"
+      "mod-software-engineering-q-5",
+      "mod-software-engineering-q-6",
+      "mod-software-engineering-q-7",
+      "mod-software-engineering-q-8",
+      "mod-software-engineering-q-9",
+      "mod-software-engineering-q-10",
+      "mod-software-engineering-q-11",
+      "mod-software-engineering-q-16",
+      "mod-software-engineering-q-17",
+      "mod-software-engineering-q-21"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-software-engineering-exam-3",
+    "slug": "mock-exam",
+    "title": "软件工程 综合模拟考卷",
+    "summary": "综合圈复杂度计算、架构取舍、持续集成与设计原则的全真模拟卷，检验整体工程素养。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-software-engineering-q-5",
+      "mod-software-engineering-q-7",
+      "mod-software-engineering-q-11",
+      "mod-software-engineering-q-12",
+      "mod-software-engineering-q-13",
+      "mod-software-engineering-q-14",
+      "mod-software-engineering-q-16",
+      "mod-software-engineering-q-17",
+      "mod-software-engineering-q-18",
+      "mod-software-engineering-q-21",
+      "mod-software-engineering-q-22",
+      "mod-software-engineering-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
