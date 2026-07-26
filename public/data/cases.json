@@ -5,11 +5,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003221",
-      "se-q-001814",
-      "se-q-001186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -29,11 +25,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000078",
-      "se-q-002617",
-      "se-q-002649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -53,11 +45,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001746",
-      "se-q-003548",
-      "se-q-000576"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -77,11 +65,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000999",
-      "se-q-002324",
-      "se-q-002651"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -101,11 +85,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003089",
-      "se-q-000454",
-      "se-q-000669"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -125,11 +105,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000675",
-      "se-q-003086",
-      "se-q-001153"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -149,11 +125,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000617",
-      "se-q-003021",
-      "se-q-000703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -173,11 +145,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003114",
-      "se-q-002540",
-      "se-q-002477"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -197,11 +165,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001370",
-      "se-q-000733",
-      "se-q-001803"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -221,11 +185,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002043",
-      "se-q-001073",
-      "se-q-003335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -245,11 +205,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003527",
-      "se-q-002732",
-      "se-q-003163"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -269,11 +225,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000033",
-      "se-q-001132",
-      "se-q-002103"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -293,11 +245,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001415",
-      "se-q-001563",
-      "se-q-000527"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -317,11 +265,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000960",
-      "se-q-002090",
-      "se-q-000652"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -341,11 +285,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001496",
-      "se-q-001053",
-      "se-q-000334"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -365,11 +305,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001805",
-      "se-q-003694",
-      "se-q-003210"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -389,11 +325,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002218",
-      "se-q-002512",
-      "se-q-003341"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -413,11 +345,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001430",
-      "se-q-000643",
-      "se-q-003414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -437,11 +365,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001649",
-      "se-q-003196",
-      "se-q-000531"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -461,11 +385,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000681",
-      "se-q-000694",
-      "se-q-002703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -485,11 +405,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000312",
-      "se-q-003054",
-      "se-q-001737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -509,11 +425,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000113",
-      "se-q-001624",
-      "se-q-002107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -533,11 +445,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001594",
-      "se-q-001375",
-      "se-q-001779"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -557,11 +465,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000582",
-      "se-q-001361",
-      "se-q-003158"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -581,11 +485,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000869",
-      "se-q-002026",
-      "se-q-001442"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -605,11 +505,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002561",
-      "se-q-000344",
-      "se-q-001332"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -629,11 +525,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003525",
-      "se-q-002276",
-      "se-q-000671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -653,11 +545,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002544",
-      "se-q-003383",
-      "se-q-002190"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -677,11 +565,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002233",
-      "se-q-001879",
-      "se-q-001982"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -701,11 +585,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000748",
-      "se-q-003610",
-      "se-q-002320"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -725,11 +605,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003330",
-      "se-q-003022",
-      "se-q-002060"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -749,11 +625,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001855",
-      "se-q-002134",
-      "se-q-003525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -773,11 +645,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002855",
-      "se-q-002663",
-      "se-q-000206"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -797,11 +665,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003212",
-      "se-q-000800",
-      "se-q-000215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -821,11 +685,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000379",
-      "se-q-003145",
-      "se-q-001882"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -845,11 +705,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001493",
-      "se-q-000755",
-      "se-q-003116"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -869,11 +725,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003227",
-      "se-q-001698",
-      "se-q-000485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -893,11 +745,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000714",
-      "se-q-001177",
-      "se-q-002862"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -917,11 +765,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002981",
-      "se-q-002013",
-      "se-q-002173"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -941,11 +785,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000249",
-      "se-q-002896",
-      "se-q-000901"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -965,11 +805,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000208",
-      "se-q-003534",
-      "se-q-002246"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -989,11 +825,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003423",
-      "se-q-002578",
-      "se-q-000445"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003518",
-      "se-q-000180",
-      "se-q-001406"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000536",
-      "se-q-003525",
-      "se-q-001931"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000202",
-      "se-q-001994",
-      "se-q-002091"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000035",
-      "se-q-001036",
-      "se-q-003461"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000844",
-      "se-q-002381",
-      "se-q-000081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003359",
-      "se-q-000295",
-      "se-q-003549"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002373",
-      "se-q-001670",
-      "se-q-000431"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003364",
-      "se-q-003174",
-      "se-q-003139"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000671",
-      "se-q-000922",
-      "se-q-002455"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000463",
-      "se-q-001612",
-      "se-q-001898"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002812",
-      "se-q-003353",
-      "se-q-001767"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001156",
-      "se-q-001478",
-      "se-q-001168"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000099",
-      "se-q-002587",
-      "se-q-001249"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001370",
-      "se-q-002605",
-      "se-q-000385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003413",
-      "se-q-003328",
-      "se-q-002987"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001858",
-      "se-q-002715",
-      "se-q-001377"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003053",
-      "se-q-001955",
-      "se-q-002697"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000935",
-      "se-q-003375",
-      "se-q-000481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002984",
-      "se-q-001609",
-      "se-q-001963"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002983",
-      "se-q-003630",
-      "se-q-000974"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003489",
-      "se-q-003259",
-      "se-q-003148"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001040",
-      "se-q-002160",
-      "se-q-002077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001417",
-      "se-q-002748",
-      "se-q-003181"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003105",
-      "se-q-003432",
-      "se-q-003138"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002857",
-      "se-q-000709",
-      "se-q-002784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001931",
-      "se-q-002793",
-      "se-q-003007"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-003242",
-      "se-q-002818",
-      "se-q-003525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002850",
-      "se-q-001707",
-      "se-q-002938"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000956",
-      "se-q-000073",
-      "se-q-000701"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001406",
-      "se-q-001000",
-      "se-q-003556"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-000448",
-      "se-q-002500",
-      "se-q-000290"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002043",
-      "se-q-002613",
-      "se-q-001833"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001560",
-      "se-q-003466",
-      "se-q-002084"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002090",
-      "se-q-001815",
-      "se-q-001788"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001251",
-      "se-q-002931",
-      "se-q-003485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001895",
-      "se-q-000571",
-      "se-q-001081"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-002980",
-      "se-q-001024",
-      "se-q-002096"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "se-q-001598",
-      "se-q-001912",
-      "se-q-000859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001126",
-      "se-q-001898",
-      "se-q-001202"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003149",
-      "se-q-002992",
-      "se-q-000672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003319",
-      "se-q-001723",
-      "se-q-000928"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000599",
-      "se-q-001215",
-      "se-q-001347"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002473",
-      "se-q-002906",
-      "se-q-002734"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001268",
-      "se-q-002841",
-      "se-q-001613"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000680",
-      "se-q-002782",
-      "se-q-002784"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000951",
-      "se-q-002371",
-      "se-q-001717"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002429",
-      "se-q-003415",
-      "se-q-003554"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001629",
-      "se-q-000622",
-      "se-q-001847"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002382",
-      "se-q-001187",
-      "se-q-000113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003621",
-      "se-q-002990",
-      "se-q-002037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002198",
-      "se-q-001719",
-      "se-q-000746"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002680",
-      "se-q-002832",
-      "se-q-000956"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002196",
-      "se-q-001836",
-      "se-q-001029"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001035",
-      "se-q-002951",
-      "se-q-003113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002965",
-      "se-q-000113",
-      "se-q-003463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000349",
-      "se-q-001851",
-      "se-q-000757"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003518",
-      "se-q-000378",
-      "se-q-002946"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002898",
-      "se-q-003307",
-      "se-q-001502"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003215",
-      "se-q-001833",
-      "se-q-001259"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000666",
-      "se-q-000760",
-      "se-q-002897"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002850",
-      "se-q-000027",
-      "se-q-001538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000037",
-      "se-q-001976",
-      "se-q-003037"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000306",
-      "se-q-002150",
-      "se-q-002109"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001733",
-      "se-q-003096",
-      "se-q-002989"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001196",
-      "se-q-003356",
-      "se-q-003585"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001556",
-      "se-q-002473",
-      "se-q-003526"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000466",
-      "se-q-003321",
-      "se-q-003658"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002146",
-      "se-q-000461",
-      "se-q-001136"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003542",
-      "se-q-003492",
-      "se-q-000934"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002561",
-      "se-q-002600",
-      "se-q-003463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002186",
-      "se-q-002640",
-      "se-q-002025"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003439",
-      "se-q-001762",
-      "se-q-000922"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002020",
-      "se-q-001200",
-      "se-q-003243"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001273",
-      "se-q-001805",
-      "se-q-003416"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002007",
-      "se-q-003629",
-      "se-q-000021"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003052",
-      "se-q-000146",
-      "se-q-000951"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000221",
-      "se-q-002456",
-      "se-q-002831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002348",
-      "se-q-000429",
-      "se-q-000468"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000534",
-      "se-q-001946",
-      "se-q-001954"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002038",
-      "se-q-003242",
-      "se-q-000511"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001771",
-      "se-q-001163",
-      "se-q-000323"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003646",
-      "se-q-003578",
-      "se-q-003441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002511",
-      "se-q-001254",
-      "se-q-002636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000033",
-      "se-q-003674",
-      "se-q-003503"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000789",
-      "se-q-001609",
-      "se-q-000194"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002730",
-      "se-q-001479",
-      "se-q-001060"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001291",
-      "se-q-002753",
-      "se-q-003495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001432",
-      "se-q-003146",
-      "se-q-003018"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002460",
-      "se-q-001029",
-      "se-q-000620"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002937",
-      "se-q-000629",
-      "se-q-000178"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000428",
-      "se-q-003420",
-      "se-q-003289"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002429",
-      "se-q-003696",
-      "se-q-000224"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003031",
-      "se-q-003601",
-      "se-q-003574"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001920",
-      "se-q-003435",
-      "se-q-002263"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000025",
-      "se-q-000660",
-      "se-q-002142"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001396",
-      "se-q-002518",
-      "se-q-001023"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001226",
-      "se-q-000964",
-      "se-q-002389"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002763",
-      "se-q-001281",
-      "se-q-001301"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002975",
-      "se-q-002312",
-      "se-q-001358"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002333",
-      "se-q-001240",
-      "se-q-002614"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002996",
-      "se-q-002295",
-      "se-q-003675"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003607",
-      "se-q-002091",
-      "se-q-000816"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000067",
-      "se-q-002328",
-      "se-q-000314"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001240",
-      "se-q-000795",
-      "se-q-001039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003662",
-      "se-q-000282",
-      "se-q-002817"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-003156",
-      "se-q-001825",
-      "se-q-003560"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002768",
-      "se-q-002881",
-      "se-q-003244"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002885",
-      "se-q-002832",
-      "se-q-000726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002413",
-      "se-q-003309",
-      "se-q-001556"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001283",
-      "se-q-000987",
-      "se-q-001135"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000920",
-      "se-q-002082",
-      "se-q-003568"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002848",
-      "se-q-002051",
-      "se-q-003074"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001910",
-      "se-q-003170",
-      "se-q-001733"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-000881",
-      "se-q-002277",
-      "se-q-002345"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-001717",
-      "se-q-002194",
-      "se-q-002878"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002256",
-      "se-q-002881",
-      "se-q-001612"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002926",
-      "se-q-001457",
-      "se-q-000682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "se-q-002560",
-      "se-q-002369",
-      "se-q-000869"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001472",
-      "se-q-001185",
-      "se-q-000306"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001704",
-      "se-q-003201",
-      "se-q-003482"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001952",
-      "se-q-000095",
-      "se-q-001392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001357",
-      "se-q-000406",
-      "se-q-001457"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001154",
-      "se-q-000342",
-      "se-q-001363"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000114",
-      "se-q-002065",
-      "se-q-000821"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002692",
-      "se-q-000232",
-      "se-q-002277"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001489",
-      "se-q-001346",
-      "se-q-002600"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000520",
-      "se-q-001917",
-      "se-q-000002"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001069",
-      "se-q-000065",
-      "se-q-001870"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001241",
-      "se-q-003101",
-      "se-q-000506"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002658",
-      "se-q-002646",
-      "se-q-001335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003522",
-      "se-q-000819",
-      "se-q-001262"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002226",
-      "se-q-002144",
-      "se-q-000388"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000137",
-      "se-q-002971",
-      "se-q-000229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001485",
-      "se-q-003344",
-      "se-q-002902"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001123",
-      "se-q-002508",
-      "se-q-002090"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002797",
-      "se-q-003346",
-      "se-q-003080"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000002",
-      "se-q-002717",
-      "se-q-002765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003047",
-      "se-q-002395",
-      "se-q-001114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002933",
-      "se-q-003211",
-      "se-q-002580"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001681",
-      "se-q-000457",
-      "se-q-000176"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000980",
-      "se-q-002508",
-      "se-q-002826"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002240",
-      "se-q-002889",
-      "se-q-003051"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002880",
-      "se-q-002631",
-      "se-q-000478"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001836",
-      "se-q-000364",
-      "se-q-000780"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003647",
-      "se-q-000005",
-      "se-q-002716"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000951",
-      "se-q-003367",
-      "se-q-003361"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000501",
-      "se-q-002723",
-      "se-q-002533"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001548",
-      "se-q-001395",
-      "se-q-002376"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003437",
-      "se-q-003177",
-      "se-q-000915"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000050",
-      "se-q-000473",
-      "se-q-000491"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001899",
-      "se-q-002574",
-      "se-q-002469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002839",
-      "se-q-002254",
-      "se-q-000078"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002726",
-      "se-q-000920",
-      "se-q-002090"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001372",
-      "se-q-002089",
-      "se-q-002018"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003107",
-      "se-q-000018",
-      "se-q-003117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000047",
-      "se-q-002115",
-      "se-q-002517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001513",
-      "se-q-000734",
-      "se-q-002645"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002623",
-      "se-q-002769",
-      "se-q-001526"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000920",
-      "se-q-003168",
-      "se-q-003690"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001447",
-      "se-q-000421",
-      "se-q-002349"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002995",
-      "se-q-002881",
-      "se-q-002411"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000245",
-      "se-q-000253",
-      "se-q-001680"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000639",
-      "se-q-001732",
-      "se-q-001248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002313",
-      "se-q-003284",
-      "se-q-003251"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001052",
-      "se-q-001266",
-      "se-q-003289"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000398",
-      "se-q-003208",
-      "se-q-002976"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002522",
-      "se-q-000264",
-      "se-q-002672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003157",
-      "se-q-001312",
-      "se-q-000958"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003485",
-      "se-q-001148",
-      "se-q-002118"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000369",
-      "se-q-000404",
-      "se-q-001716"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003333",
-      "se-q-001609",
-      "se-q-000039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001072",
-      "se-q-000618",
-      "se-q-000522"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001113",
-      "se-q-003324",
-      "se-q-000660"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002578",
-      "se-q-001445",
-      "se-q-001604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003328",
-      "se-q-001658",
-      "se-q-002320"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003631",
-      "se-q-002563",
-      "se-q-002838"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001842",
-      "se-q-003034",
-      "se-q-001567"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002948",
-      "se-q-000429",
-      "se-q-003623"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000126",
-      "se-q-002756",
-      "se-q-000563"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000172",
-      "se-q-000943",
-      "se-q-002275"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003290",
-      "se-q-000904",
-      "se-q-002881"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000378",
-      "se-q-000190",
-      "se-q-001598"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000147",
-      "se-q-000091",
-      "se-q-002532"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002341",
-      "se-q-000359",
-      "se-q-000850"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003230",
-      "se-q-002790",
-      "se-q-000620"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002465",
-      "se-q-000205",
-      "se-q-003515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001025",
-      "se-q-001736",
-      "se-q-000380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000763",
-      "se-q-000271",
-      "se-q-000098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001122",
-      "se-q-002443",
-      "se-q-002102"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000553",
-      "se-q-000125",
-      "se-q-000115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003314",
-      "se-q-000351",
-      "se-q-000266"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000304",
-      "se-q-001428",
-      "se-q-002439"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001160",
-      "se-q-003094",
-      "se-q-002578"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001470",
-      "se-q-002815",
-      "se-q-002663"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002710",
-      "se-q-001514",
-      "se-q-001691"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001656",
-      "se-q-003273",
-      "se-q-000338"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003442",
-      "se-q-002454",
-      "se-q-002006"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000589",
-      "se-q-001267",
-      "se-q-002060"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000605",
-      "se-q-003199",
-      "se-q-000338"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000582",
-      "se-q-001930",
-      "se-q-000248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000289",
-      "se-q-003117",
-      "se-q-002365"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000339",
-      "se-q-000747",
-      "se-q-003297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003532",
-      "se-q-003145",
-      "se-q-003445"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过WBS掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000888",
-      "se-q-002015",
-      "se-q-001230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "WBS"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过迭代计划掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003438",
-      "se-q-001926",
-      "se-q-000256"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "迭代计划"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过风险清单掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000454",
-      "se-q-001531",
-      "se-q-002489"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "风险清单"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过测试协作掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000706",
-      "se-q-003449",
-      "se-q-003184"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "测试协作"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过缺陷流转掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002638",
-      "se-q-001039",
-      "se-q-002300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "缺陷流转"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过版本发布掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002343",
-      "se-q-003184",
-      "se-q-001001"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "版本发布"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过接口设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001277",
-      "se-q-003441",
-      "se-q-002654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "接口设计"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过数据库设计掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001942",
-      "se-q-002899",
-      "se-q-001107"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数据库设计"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过课程设计报告掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001753",
-      "se-q-001459",
-      "se-q-000268"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "课程设计报告"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过SE面试掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-002306",
-      "se-q-001225",
-      "se-q-000605"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "SE面试"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过需求分析掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-001257",
-      "se-q-002990",
-      "se-q-003442"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "需求分析"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过用例图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003415",
-      "se-q-000623",
-      "se-q-002986"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用例图"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过类图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-003673",
-      "se-q-003216",
-      "se-q-002306"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "类图"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过顺序图掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000112",
-      "se-q-000792",
-      "se-q-002248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "顺序图"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过用户故事掌握SE",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "se-q-000723",
-      "se-q-003588",
-      "se-q-001402"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "用户故事"
     ],
