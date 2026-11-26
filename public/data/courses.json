@@ -1,71 +1,67 @@
 [
   {
     "id": "mod-software-engineering-c-1",
-    "title": "软件工程与项目管理 架构原理与初始化",
+    "title": "过程模型与需求发现 / 非功能需求与用例建模",
     "slug": "course-1",
-    "summary": "深度探索 软件工程与项目管理 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖软件过程模型、瀑布模型、原型模型、需求分析、非功能需求、UML、用例图。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.3,
     "lessons": [
       "mod-software-engineering-l-1",
       "mod-software-engineering-l-2"
     ],
     "tags": [
-      "软件工程",
+      "软件过程模型",
+      "瀑布模型",
+      "原型模型",
       "需求分析",
+      "非功能需求",
       "UML",
-      "项目管理",
-      "敏捷开发",
-      "架构设计",
-      "软件质量",
-      "课程设计"
+      "用例图"
     ]
   },
   {
     "id": "mod-software-engineering-c-2",
-    "title": "软件工程与项目管理 核心机制与开发实战",
+    "title": "类结构与消息时序 / 高内聚与低耦合",
     "slug": "course-2",
-    "summary": "掌握 软件工程与项目管理 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖UML、类图、组合聚合、时序图、模块化设计、内聚、耦合。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-software-engineering-l-3",
       "mod-software-engineering-l-4"
     ],
     "tags": [
-      "软件工程",
-      "需求分析",
       "UML",
-      "项目管理",
-      "敏捷开发",
-      "架构设计",
-      "软件质量",
-      "课程设计"
+      "类图",
+      "组合聚合",
+      "时序图",
+      "模块化设计",
+      "内聚",
+      "耦合"
     ]
   },
   {
     "id": "mod-software-engineering-c-3",
-    "title": "软件工程与项目管理 高级优化与生产部署",
+    "title": "迭代计划与 Scrum 角色 / 复杂度度量与持续集成",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖敏捷开发、Scrum、圈复杂度、软件度量、持续集成、DevOps。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-software-engineering-l-5",
       "mod-software-engineering-l-6"
     ],
     "tags": [
-      "软件工程",
-      "需求分析",
-      "UML",
-      "项目管理",
       "敏捷开发",
-      "架构设计",
-      "软件质量",
-      "课程设计"
+      "Scrum",
+      "圈复杂度",
+      "软件度量",
+      "持续集成",
+      "DevOps"
     ]
   }
 ]

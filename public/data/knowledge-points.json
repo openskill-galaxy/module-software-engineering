@@ -29,13 +29,17 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-20"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "软件生命周期",
     "summary": "开发全过程",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-20"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 软件生命周期\n\n开发全过程",
@@ -50,13 +54,19 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-2",
+      "mod-software-engineering-q-15"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "需求分析",
     "summary": "需求定义",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-2",
+      "mod-software-engineering-q-15"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 需求分析\n\n需求定义",
@@ -71,13 +81,27 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-3",
+      "mod-software-engineering-q-5",
+      "mod-software-engineering-q-6",
+      "mod-software-engineering-q-9",
+      "mod-software-engineering-q-17",
+      "mod-software-engineering-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "UML",
     "summary": "统一建模语言",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-3",
+      "mod-software-engineering-q-5",
+      "mod-software-engineering-q-6",
+      "mod-software-engineering-q-9",
+      "mod-software-engineering-q-17",
+      "mod-software-engineering-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# UML\n\n统一建模语言",
@@ -92,13 +116,19 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-3",
+      "mod-software-engineering-q-5"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "用例图",
     "summary": "功能建模",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-3",
+      "mod-software-engineering-q-5"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 用例图\n\n功能建模",
@@ -113,13 +143,19 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-6",
+      "mod-software-engineering-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "类图",
     "summary": "静态结构",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-6",
+      "mod-software-engineering-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 类图\n\n静态结构",
@@ -155,13 +191,17 @@
       "SE"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-13"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "架构设计",
     "summary": "系统结构",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-13"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 架构设计\n\n系统结构",
@@ -176,13 +216,23 @@
       "SE"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-4",
+      "mod-software-engineering-q-8",
+      "mod-software-engineering-q-16",
+      "mod-software-engineering-q-21"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "敏捷开发",
     "summary": "迭代增量",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-4",
+      "mod-software-engineering-q-8",
+      "mod-software-engineering-q-16",
+      "mod-software-engineering-q-21"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 敏捷开发\n\n迭代增量",
@@ -197,13 +247,19 @@
       "SE"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-4",
+      "mod-software-engineering-q-16"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Scrum",
     "summary": "敏捷框架",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-4",
+      "mod-software-engineering-q-16"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Scrum\n\n敏捷框架",
@@ -218,13 +274,17 @@
       "SE"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-software-engineering-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "项目管理",
     "summary": "计划协调",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-software-engineering-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目管理\n\n计划协调",
@@ -333,7 +393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念16\n\nSE概念",
-    "slug": "se概念16"
+    "slug": "se概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0017",
@@ -354,7 +415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念17\n\nSE概念",
-    "slug": "se概念17"
+    "slug": "se概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0018",
@@ -375,7 +437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念18\n\nSE概念",
-    "slug": "se概念18"
+    "slug": "se概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0019",
@@ -396,7 +459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念19\n\nSE概念",
-    "slug": "se概念19"
+    "slug": "se概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0020",
@@ -417,7 +481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念20\n\nSE概念",
-    "slug": "se概念20"
+    "slug": "se概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0021",
@@ -438,7 +503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念21\n\nSE概念",
-    "slug": "se概念21"
+    "slug": "se概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0022",
@@ -459,7 +525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念22\n\nSE概念",
-    "slug": "se概念22"
+    "slug": "se概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0023",
@@ -480,7 +547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念23\n\nSE概念",
-    "slug": "se概念23"
+    "slug": "se概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0024",
@@ -501,7 +569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念24\n\nSE概念",
-    "slug": "se概念24"
+    "slug": "se概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0025",
@@ -522,7 +591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念25\n\nSE概念",
-    "slug": "se概念25"
+    "slug": "se概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0026",
@@ -543,7 +613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念26\n\nSE概念",
-    "slug": "se概念26"
+    "slug": "se概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0027",
@@ -564,7 +635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念27\n\nSE概念",
-    "slug": "se概念27"
+    "slug": "se概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0028",
@@ -585,7 +657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念28\n\nSE概念",
-    "slug": "se概念28"
+    "slug": "se概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0029",
@@ -606,7 +679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念29\n\nSE概念",
-    "slug": "se概念29"
+    "slug": "se概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0030",
@@ -627,7 +701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念30\n\nSE概念",
-    "slug": "se概念30"
+    "slug": "se概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0031",
@@ -648,7 +723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念31\n\nSE概念",
-    "slug": "se概念31"
+    "slug": "se概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0032",
@@ -669,7 +745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念32\n\nSE概念",
-    "slug": "se概念32"
+    "slug": "se概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0033",
@@ -690,7 +767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念33\n\nSE概念",
-    "slug": "se概念33"
+    "slug": "se概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0034",
@@ -711,7 +789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念34\n\nSE概念",
-    "slug": "se概念34"
+    "slug": "se概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0035",
@@ -732,7 +811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念35\n\nSE概念",
-    "slug": "se概念35"
+    "slug": "se概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0036",
@@ -753,7 +833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念36\n\nSE概念",
-    "slug": "se概念36"
+    "slug": "se概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0037",
@@ -774,7 +855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念37\n\nSE概念",
-    "slug": "se概念37"
+    "slug": "se概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0038",
@@ -795,7 +877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念38\n\nSE概念",
-    "slug": "se概念38"
+    "slug": "se概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0039",
@@ -816,7 +899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念39\n\nSE概念",
-    "slug": "se概念39"
+    "slug": "se概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0040",
@@ -837,7 +921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念40\n\nSE概念",
-    "slug": "se概念40"
+    "slug": "se概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0041",
@@ -858,7 +943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念41\n\nSE概念",
-    "slug": "se概念41"
+    "slug": "se概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0042",
@@ -879,7 +965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念42\n\nSE概念",
-    "slug": "se概念42"
+    "slug": "se概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0043",
@@ -900,7 +987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念43\n\nSE概念",
-    "slug": "se概念43"
+    "slug": "se概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0044",
@@ -921,7 +1009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念44\n\nSE概念",
-    "slug": "se概念44"
+    "slug": "se概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0045",
@@ -942,7 +1031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念45\n\nSE概念",
-    "slug": "se概念45"
+    "slug": "se概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0046",
@@ -963,7 +1053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念46\n\nSE概念",
-    "slug": "se概念46"
+    "slug": "se概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0047",
@@ -984,7 +1075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念47\n\nSE概念",
-    "slug": "se概念47"
+    "slug": "se概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0048",
@@ -1005,7 +1097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念48\n\nSE概念",
-    "slug": "se概念48"
+    "slug": "se概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0049",
@@ -1026,7 +1119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念49\n\nSE概念",
-    "slug": "se概念49"
+    "slug": "se概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0050",
@@ -1047,7 +1141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念50\n\nSE概念",
-    "slug": "se概念50"
+    "slug": "se概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0051",
@@ -1068,7 +1163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念51\n\nSE概念",
-    "slug": "se概念51"
+    "slug": "se概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0052",
@@ -1089,7 +1185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念52\n\nSE概念",
-    "slug": "se概念52"
+    "slug": "se概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0053",
@@ -1110,7 +1207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念53\n\nSE概念",
-    "slug": "se概念53"
+    "slug": "se概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0054",
@@ -1131,7 +1229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念54\n\nSE概念",
-    "slug": "se概念54"
+    "slug": "se概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0055",
@@ -1152,7 +1251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念55\n\nSE概念",
-    "slug": "se概念55"
+    "slug": "se概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0056",
@@ -1173,7 +1273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念56\n\nSE概念",
-    "slug": "se概念56"
+    "slug": "se概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0057",
@@ -1194,7 +1295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念57\n\nSE概念",
-    "slug": "se概念57"
+    "slug": "se概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0058",
@@ -1215,7 +1317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念58\n\nSE概念",
-    "slug": "se概念58"
+    "slug": "se概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0059",
@@ -1236,7 +1339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念59\n\nSE概念",
-    "slug": "se概念59"
+    "slug": "se概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0060",
@@ -1257,7 +1361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念60\n\nSE概念",
-    "slug": "se概念60"
+    "slug": "se概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0061",
@@ -1278,7 +1383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念61\n\nSE概念",
-    "slug": "se概念61"
+    "slug": "se概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0062",
@@ -1299,7 +1405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念62\n\nSE概念",
-    "slug": "se概念62"
+    "slug": "se概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0063",
@@ -1320,7 +1427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念63\n\nSE概念",
-    "slug": "se概念63"
+    "slug": "se概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0064",
@@ -1341,7 +1449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念64\n\nSE概念",
-    "slug": "se概念64"
+    "slug": "se概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0065",
@@ -1362,7 +1471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念65\n\nSE概念",
-    "slug": "se概念65"
+    "slug": "se概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0066",
@@ -1383,7 +1493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念66\n\nSE概念",
-    "slug": "se概念66"
+    "slug": "se概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0067",
@@ -1404,7 +1515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念67\n\nSE概念",
-    "slug": "se概念67"
+    "slug": "se概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0068",
@@ -1425,7 +1537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念68\n\nSE概念",
-    "slug": "se概念68"
+    "slug": "se概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0069",
@@ -1446,7 +1559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念69\n\nSE概念",
-    "slug": "se概念69"
+    "slug": "se概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0070",
@@ -1467,7 +1581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念70\n\nSE概念",
-    "slug": "se概念70"
+    "slug": "se概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0071",
@@ -1488,7 +1603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念71\n\nSE概念",
-    "slug": "se概念71"
+    "slug": "se概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0072",
@@ -1509,7 +1625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念72\n\nSE概念",
-    "slug": "se概念72"
+    "slug": "se概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0073",
@@ -1530,7 +1647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念73\n\nSE概念",
-    "slug": "se概念73"
+    "slug": "se概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0074",
@@ -1551,7 +1669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念74\n\nSE概念",
-    "slug": "se概念74"
+    "slug": "se概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0075",
@@ -1572,7 +1691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念75\n\nSE概念",
-    "slug": "se概念75"
+    "slug": "se概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0076",
@@ -1593,7 +1713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念76\n\nSE概念",
-    "slug": "se概念76"
+    "slug": "se概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0077",
@@ -1614,7 +1735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念77\n\nSE概念",
-    "slug": "se概念77"
+    "slug": "se概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0078",
@@ -1635,7 +1757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念78\n\nSE概念",
-    "slug": "se概念78"
+    "slug": "se概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0079",
@@ -1656,7 +1779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念79\n\nSE概念",
-    "slug": "se概念79"
+    "slug": "se概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0080",
@@ -1677,7 +1801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念80\n\nSE概念",
-    "slug": "se概念80"
+    "slug": "se概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0081",
@@ -1698,7 +1823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念81\n\nSE概念",
-    "slug": "se概念81"
+    "slug": "se概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0082",
@@ -1719,7 +1845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念82\n\nSE概念",
-    "slug": "se概念82"
+    "slug": "se概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0083",
@@ -1740,7 +1867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念83\n\nSE概念",
-    "slug": "se概念83"
+    "slug": "se概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0084",
@@ -1761,7 +1889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念84\n\nSE概念",
-    "slug": "se概念84"
+    "slug": "se概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0085",
@@ -1782,7 +1911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念85\n\nSE概念",
-    "slug": "se概念85"
+    "slug": "se概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0086",
@@ -1803,7 +1933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念86\n\nSE概念",
-    "slug": "se概念86"
+    "slug": "se概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0087",
@@ -1824,7 +1955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念87\n\nSE概念",
-    "slug": "se概念87"
+    "slug": "se概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0088",
@@ -1845,7 +1977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念88\n\nSE概念",
-    "slug": "se概念88"
+    "slug": "se概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0089",
@@ -1866,7 +1999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念89\n\nSE概念",
-    "slug": "se概念89"
+    "slug": "se概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0090",
@@ -1887,7 +2021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念90\n\nSE概念",
-    "slug": "se概念90"
+    "slug": "se概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0091",
@@ -1908,7 +2043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念91\n\nSE概念",
-    "slug": "se概念91"
+    "slug": "se概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0092",
@@ -1929,7 +2065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念92\n\nSE概念",
-    "slug": "se概念92"
+    "slug": "se概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0093",
@@ -1950,7 +2087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念93\n\nSE概念",
-    "slug": "se概念93"
+    "slug": "se概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0094",
@@ -1971,7 +2109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念94\n\nSE概念",
-    "slug": "se概念94"
+    "slug": "se概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0095",
@@ -1992,7 +2131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念95\n\nSE概念",
-    "slug": "se概念95"
+    "slug": "se概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0096",
@@ -2013,7 +2153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念96\n\nSE概念",
-    "slug": "se概念96"
+    "slug": "se概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0097",
@@ -2034,7 +2175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念97\n\nSE概念",
-    "slug": "se概念97"
+    "slug": "se概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0098",
@@ -2055,7 +2197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念98\n\nSE概念",
-    "slug": "se概念98"
+    "slug": "se概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0099",
@@ -2076,7 +2219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念99\n\nSE概念",
-    "slug": "se概念99"
+    "slug": "se概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0100",
@@ -2097,7 +2241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念100\n\nSE概念",
-    "slug": "se概念100"
+    "slug": "se概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0101",
@@ -2118,7 +2263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念101\n\nSE概念",
-    "slug": "se概念101"
+    "slug": "se概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0102",
@@ -2139,7 +2285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念102\n\nSE概念",
-    "slug": "se概念102"
+    "slug": "se概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0103",
@@ -2160,7 +2307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念103\n\nSE概念",
-    "slug": "se概念103"
+    "slug": "se概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0104",
@@ -2181,7 +2329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念104\n\nSE概念",
-    "slug": "se概念104"
+    "slug": "se概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0105",
@@ -2202,7 +2351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念105\n\nSE概念",
-    "slug": "se概念105"
+    "slug": "se概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0106",
@@ -2223,7 +2373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念106\n\nSE概念",
-    "slug": "se概念106"
+    "slug": "se概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0107",
@@ -2244,7 +2395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念107\n\nSE概念",
-    "slug": "se概念107"
+    "slug": "se概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0108",
@@ -2265,7 +2417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念108\n\nSE概念",
-    "slug": "se概念108"
+    "slug": "se概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0109",
@@ -2286,7 +2439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念109\n\nSE概念",
-    "slug": "se概念109"
+    "slug": "se概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0110",
@@ -2307,7 +2461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念110\n\nSE概念",
-    "slug": "se概念110"
+    "slug": "se概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0111",
@@ -2328,7 +2483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念111\n\nSE概念",
-    "slug": "se概念111"
+    "slug": "se概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0112",
@@ -2349,7 +2505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念112\n\nSE概念",
-    "slug": "se概念112"
+    "slug": "se概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0113",
@@ -2370,7 +2527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念113\n\nSE概念",
-    "slug": "se概念113"
+    "slug": "se概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0114",
@@ -2391,7 +2549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念114\n\nSE概念",
-    "slug": "se概念114"
+    "slug": "se概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0115",
@@ -2412,7 +2571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念115\n\nSE概念",
-    "slug": "se概念115"
+    "slug": "se概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0116",
@@ -2433,7 +2593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念116\n\nSE概念",
-    "slug": "se概念116"
+    "slug": "se概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0117",
@@ -2454,7 +2615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念117\n\nSE概念",
-    "slug": "se概念117"
+    "slug": "se概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0118",
@@ -2475,7 +2637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念118\n\nSE概念",
-    "slug": "se概念118"
+    "slug": "se概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0119",
@@ -2496,7 +2659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念119\n\nSE概念",
-    "slug": "se概念119"
+    "slug": "se概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0120",
@@ -2517,7 +2681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念120\n\nSE概念",
-    "slug": "se概念120"
+    "slug": "se概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0121",
@@ -2538,7 +2703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念121\n\nSE概念",
-    "slug": "se概念121"
+    "slug": "se概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0122",
@@ -2559,7 +2725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念122\n\nSE概念",
-    "slug": "se概念122"
+    "slug": "se概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0123",
@@ -2580,7 +2747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念123\n\nSE概念",
-    "slug": "se概念123"
+    "slug": "se概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0124",
@@ -2601,7 +2769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念124\n\nSE概念",
-    "slug": "se概念124"
+    "slug": "se概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0125",
@@ -2622,7 +2791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念125\n\nSE概念",
-    "slug": "se概念125"
+    "slug": "se概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0126",
@@ -2643,7 +2813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念126\n\nSE概念",
-    "slug": "se概念126"
+    "slug": "se概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0127",
@@ -2664,7 +2835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念127\n\nSE概念",
-    "slug": "se概念127"
+    "slug": "se概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0128",
@@ -2685,7 +2857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念128\n\nSE概念",
-    "slug": "se概念128"
+    "slug": "se概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0129",
@@ -2706,7 +2879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念129\n\nSE概念",
-    "slug": "se概念129"
+    "slug": "se概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0130",
@@ -2727,7 +2901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念130\n\nSE概念",
-    "slug": "se概念130"
+    "slug": "se概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0131",
@@ -2748,7 +2923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念131\n\nSE概念",
-    "slug": "se概念131"
+    "slug": "se概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0132",
@@ -2769,7 +2945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念132\n\nSE概念",
-    "slug": "se概念132"
+    "slug": "se概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0133",
@@ -2790,7 +2967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念133\n\nSE概念",
-    "slug": "se概念133"
+    "slug": "se概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0134",
@@ -2811,7 +2989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念134\n\nSE概念",
-    "slug": "se概念134"
+    "slug": "se概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0135",
@@ -2832,7 +3011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念135\n\nSE概念",
-    "slug": "se概念135"
+    "slug": "se概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0136",
@@ -2853,7 +3033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念136\n\nSE概念",
-    "slug": "se概念136"
+    "slug": "se概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0137",
@@ -2874,7 +3055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念137\n\nSE概念",
-    "slug": "se概念137"
+    "slug": "se概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0138",
@@ -2895,7 +3077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念138\n\nSE概念",
-    "slug": "se概念138"
+    "slug": "se概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0139",
@@ -2916,7 +3099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念139\n\nSE概念",
-    "slug": "se概念139"
+    "slug": "se概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0140",
@@ -2937,7 +3121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念140\n\nSE概念",
-    "slug": "se概念140"
+    "slug": "se概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0141",
@@ -2958,7 +3143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念141\n\nSE概念",
-    "slug": "se概念141"
+    "slug": "se概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0142",
@@ -2979,7 +3165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念142\n\nSE概念",
-    "slug": "se概念142"
+    "slug": "se概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0143",
@@ -3000,7 +3187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念143\n\nSE概念",
-    "slug": "se概念143"
+    "slug": "se概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0144",
@@ -3021,7 +3209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念144\n\nSE概念",
-    "slug": "se概念144"
+    "slug": "se概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0145",
@@ -3042,7 +3231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念145\n\nSE概念",
-    "slug": "se概念145"
+    "slug": "se概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0146",
@@ -3063,7 +3253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念146\n\nSE概念",
-    "slug": "se概念146"
+    "slug": "se概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0147",
@@ -3084,7 +3275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念147\n\nSE概念",
-    "slug": "se概念147"
+    "slug": "se概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0148",
@@ -3105,7 +3297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念148\n\nSE概念",
-    "slug": "se概念148"
+    "slug": "se概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0149",
@@ -3126,7 +3319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念149\n\nSE概念",
-    "slug": "se概念149"
+    "slug": "se概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0150",
@@ -3147,7 +3341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念150\n\nSE概念",
-    "slug": "se概念150"
+    "slug": "se概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0151",
@@ -3168,7 +3363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念151\n\nSE概念",
-    "slug": "se概念151"
+    "slug": "se概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0152",
@@ -3189,7 +3385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念152\n\nSE概念",
-    "slug": "se概念152"
+    "slug": "se概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0153",
@@ -3210,7 +3407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念153\n\nSE概念",
-    "slug": "se概念153"
+    "slug": "se概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0154",
@@ -3231,7 +3429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念154\n\nSE概念",
-    "slug": "se概念154"
+    "slug": "se概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0155",
@@ -3252,7 +3451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念155\n\nSE概念",
-    "slug": "se概念155"
+    "slug": "se概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0156",
@@ -3273,7 +3473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念156\n\nSE概念",
-    "slug": "se概念156"
+    "slug": "se概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0157",
@@ -3294,7 +3495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念157\n\nSE概念",
-    "slug": "se概念157"
+    "slug": "se概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0158",
@@ -3315,7 +3517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念158\n\nSE概念",
-    "slug": "se概念158"
+    "slug": "se概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0159",
@@ -3336,7 +3539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念159\n\nSE概念",
-    "slug": "se概念159"
+    "slug": "se概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0160",
@@ -3357,7 +3561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念160\n\nSE概念",
-    "slug": "se概念160"
+    "slug": "se概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0161",
@@ -3378,7 +3583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念161\n\nSE概念",
-    "slug": "se概念161"
+    "slug": "se概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0162",
@@ -3399,7 +3605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念162\n\nSE概念",
-    "slug": "se概念162"
+    "slug": "se概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0163",
@@ -3420,7 +3627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念163\n\nSE概念",
-    "slug": "se概念163"
+    "slug": "se概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0164",
@@ -3441,7 +3649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念164\n\nSE概念",
-    "slug": "se概念164"
+    "slug": "se概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0165",
@@ -3462,7 +3671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念165\n\nSE概念",
-    "slug": "se概念165"
+    "slug": "se概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0166",
@@ -3483,7 +3693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念166\n\nSE概念",
-    "slug": "se概念166"
+    "slug": "se概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0167",
@@ -3504,7 +3715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念167\n\nSE概念",
-    "slug": "se概念167"
+    "slug": "se概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0168",
@@ -3525,7 +3737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念168\n\nSE概念",
-    "slug": "se概念168"
+    "slug": "se概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0169",
@@ -3546,7 +3759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念169\n\nSE概念",
-    "slug": "se概念169"
+    "slug": "se概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0170",
@@ -3567,7 +3781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念170\n\nSE概念",
-    "slug": "se概念170"
+    "slug": "se概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0171",
@@ -3588,7 +3803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念171\n\nSE概念",
-    "slug": "se概念171"
+    "slug": "se概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0172",
@@ -3609,7 +3825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念172\n\nSE概念",
-    "slug": "se概念172"
+    "slug": "se概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0173",
@@ -3630,7 +3847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念173\n\nSE概念",
-    "slug": "se概念173"
+    "slug": "se概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0174",
@@ -3651,7 +3869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念174\n\nSE概念",
-    "slug": "se概念174"
+    "slug": "se概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0175",
@@ -3672,7 +3891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念175\n\nSE概念",
-    "slug": "se概念175"
+    "slug": "se概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0176",
@@ -3693,7 +3913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念176\n\nSE概念",
-    "slug": "se概念176"
+    "slug": "se概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0177",
@@ -3714,7 +3935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念177\n\nSE概念",
-    "slug": "se概念177"
+    "slug": "se概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0178",
@@ -3735,7 +3957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念178\n\nSE概念",
-    "slug": "se概念178"
+    "slug": "se概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0179",
@@ -3756,7 +3979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念179\n\nSE概念",
-    "slug": "se概念179"
+    "slug": "se概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0180",
@@ -3777,7 +4001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念180\n\nSE概念",
-    "slug": "se概念180"
+    "slug": "se概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0181",
@@ -3798,7 +4023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念181\n\nSE概念",
-    "slug": "se概念181"
+    "slug": "se概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0182",
@@ -3819,7 +4045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念182\n\nSE概念",
-    "slug": "se概念182"
+    "slug": "se概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0183",
@@ -3840,7 +4067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念183\n\nSE概念",
-    "slug": "se概念183"
+    "slug": "se概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0184",
@@ -3861,7 +4089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念184\n\nSE概念",
-    "slug": "se概念184"
+    "slug": "se概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0185",
@@ -3882,7 +4111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念185\n\nSE概念",
-    "slug": "se概念185"
+    "slug": "se概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0186",
@@ -3903,7 +4133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念186\n\nSE概念",
-    "slug": "se概念186"
+    "slug": "se概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0187",
@@ -3924,7 +4155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念187\n\nSE概念",
-    "slug": "se概念187"
+    "slug": "se概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0188",
@@ -3945,7 +4177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念188\n\nSE概念",
-    "slug": "se概念188"
+    "slug": "se概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0189",
@@ -3966,7 +4199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念189\n\nSE概念",
-    "slug": "se概念189"
+    "slug": "se概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0190",
@@ -3987,7 +4221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念190\n\nSE概念",
-    "slug": "se概念190"
+    "slug": "se概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0191",
@@ -4008,7 +4243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念191\n\nSE概念",
-    "slug": "se概念191"
+    "slug": "se概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0192",
@@ -4029,7 +4265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念192\n\nSE概念",
-    "slug": "se概念192"
+    "slug": "se概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0193",
@@ -4050,7 +4287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念193\n\nSE概念",
-    "slug": "se概念193"
+    "slug": "se概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0194",
@@ -4071,7 +4309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念194\n\nSE概念",
-    "slug": "se概念194"
+    "slug": "se概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0195",
@@ -4092,7 +4331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念195\n\nSE概念",
-    "slug": "se概念195"
+    "slug": "se概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0196",
@@ -4113,7 +4353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念196\n\nSE概念",
-    "slug": "se概念196"
+    "slug": "se概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0197",
@@ -4134,7 +4375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念197\n\nSE概念",
-    "slug": "se概念197"
+    "slug": "se概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0198",
@@ -4155,7 +4397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念198\n\nSE概念",
-    "slug": "se概念198"
+    "slug": "se概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0199",
@@ -4176,7 +4419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念199\n\nSE概念",
-    "slug": "se概念199"
+    "slug": "se概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0200",
@@ -4197,7 +4441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念200\n\nSE概念",
-    "slug": "se概念200"
+    "slug": "se概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0201",
@@ -4218,7 +4463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念201\n\nSE概念",
-    "slug": "se概念201"
+    "slug": "se概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0202",
@@ -4239,7 +4485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念202\n\nSE概念",
-    "slug": "se概念202"
+    "slug": "se概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0203",
@@ -4260,7 +4507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念203\n\nSE概念",
-    "slug": "se概念203"
+    "slug": "se概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0204",
@@ -4281,7 +4529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念204\n\nSE概念",
-    "slug": "se概念204"
+    "slug": "se概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0205",
@@ -4302,7 +4551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念205\n\nSE概念",
-    "slug": "se概念205"
+    "slug": "se概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0206",
@@ -4323,7 +4573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念206\n\nSE概念",
-    "slug": "se概念206"
+    "slug": "se概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0207",
@@ -4344,7 +4595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念207\n\nSE概念",
-    "slug": "se概念207"
+    "slug": "se概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0208",
@@ -4365,7 +4617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念208\n\nSE概念",
-    "slug": "se概念208"
+    "slug": "se概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0209",
@@ -4386,7 +4639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念209\n\nSE概念",
-    "slug": "se概念209"
+    "slug": "se概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0210",
@@ -4407,7 +4661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念210\n\nSE概念",
-    "slug": "se概念210"
+    "slug": "se概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0211",
@@ -4428,7 +4683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念211\n\nSE概念",
-    "slug": "se概念211"
+    "slug": "se概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0212",
@@ -4449,7 +4705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念212\n\nSE概念",
-    "slug": "se概念212"
+    "slug": "se概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0213",
@@ -4470,7 +4727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念213\n\nSE概念",
-    "slug": "se概念213"
+    "slug": "se概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0214",
@@ -4491,7 +4749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念214\n\nSE概念",
-    "slug": "se概念214"
+    "slug": "se概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0215",
@@ -4512,7 +4771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念215\n\nSE概念",
-    "slug": "se概念215"
+    "slug": "se概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0216",
@@ -4533,7 +4793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念216\n\nSE概念",
-    "slug": "se概念216"
+    "slug": "se概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0217",
@@ -4554,7 +4815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念217\n\nSE概念",
-    "slug": "se概念217"
+    "slug": "se概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0218",
@@ -4575,7 +4837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念218\n\nSE概念",
-    "slug": "se概念218"
+    "slug": "se概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0219",
@@ -4596,7 +4859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念219\n\nSE概念",
-    "slug": "se概念219"
+    "slug": "se概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0220",
@@ -4617,7 +4881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念220\n\nSE概念",
-    "slug": "se概念220"
+    "slug": "se概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0221",
@@ -4638,7 +4903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念221\n\nSE概念",
-    "slug": "se概念221"
+    "slug": "se概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0222",
@@ -4659,7 +4925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念222\n\nSE概念",
-    "slug": "se概念222"
+    "slug": "se概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0223",
@@ -4680,7 +4947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念223\n\nSE概念",
-    "slug": "se概念223"
+    "slug": "se概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0224",
@@ -4701,7 +4969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念224\n\nSE概念",
-    "slug": "se概念224"
+    "slug": "se概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0225",
@@ -4722,7 +4991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念225\n\nSE概念",
-    "slug": "se概念225"
+    "slug": "se概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0226",
@@ -4743,7 +5013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念226\n\nSE概念",
-    "slug": "se概念226"
+    "slug": "se概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0227",
@@ -4764,7 +5035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念227\n\nSE概念",
-    "slug": "se概念227"
+    "slug": "se概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0228",
@@ -4785,7 +5057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念228\n\nSE概念",
-    "slug": "se概念228"
+    "slug": "se概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0229",
@@ -4806,7 +5079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念229\n\nSE概念",
-    "slug": "se概念229"
+    "slug": "se概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0230",
@@ -4827,7 +5101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念230\n\nSE概念",
-    "slug": "se概念230"
+    "slug": "se概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0231",
@@ -4848,7 +5123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念231\n\nSE概念",
-    "slug": "se概念231"
+    "slug": "se概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0232",
@@ -4869,7 +5145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念232\n\nSE概念",
-    "slug": "se概念232"
+    "slug": "se概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0233",
@@ -4890,7 +5167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念233\n\nSE概念",
-    "slug": "se概念233"
+    "slug": "se概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0234",
@@ -4911,7 +5189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念234\n\nSE概念",
-    "slug": "se概念234"
+    "slug": "se概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0235",
@@ -4932,7 +5211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念235\n\nSE概念",
-    "slug": "se概念235"
+    "slug": "se概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0236",
@@ -4953,7 +5233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念236\n\nSE概念",
-    "slug": "se概念236"
+    "slug": "se概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0237",
@@ -4974,7 +5255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念237\n\nSE概念",
-    "slug": "se概念237"
+    "slug": "se概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0238",
@@ -4995,7 +5277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念238\n\nSE概念",
-    "slug": "se概念238"
+    "slug": "se概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0239",
@@ -5016,7 +5299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念239\n\nSE概念",
-    "slug": "se概念239"
+    "slug": "se概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0240",
@@ -5037,7 +5321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念240\n\nSE概念",
-    "slug": "se概念240"
+    "slug": "se概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0241",
@@ -5058,7 +5343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念241\n\nSE概念",
-    "slug": "se概念241"
+    "slug": "se概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0242",
@@ -5079,7 +5365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念242\n\nSE概念",
-    "slug": "se概念242"
+    "slug": "se概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0243",
@@ -5100,7 +5387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念243\n\nSE概念",
-    "slug": "se概念243"
+    "slug": "se概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0244",
@@ -5121,7 +5409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念244\n\nSE概念",
-    "slug": "se概念244"
+    "slug": "se概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0245",
@@ -5142,7 +5431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念245\n\nSE概念",
-    "slug": "se概念245"
+    "slug": "se概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0246",
@@ -5163,7 +5453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念246\n\nSE概念",
-    "slug": "se概念246"
+    "slug": "se概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0247",
@@ -5184,7 +5475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念247\n\nSE概念",
-    "slug": "se概念247"
+    "slug": "se概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0248",
@@ -5205,7 +5497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念248\n\nSE概念",
-    "slug": "se概念248"
+    "slug": "se概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0249",
@@ -5226,7 +5519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念249\n\nSE概念",
-    "slug": "se概念249"
+    "slug": "se概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0250",
@@ -5247,7 +5541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念250\n\nSE概念",
-    "slug": "se概念250"
+    "slug": "se概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0251",
@@ -5268,7 +5563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念251\n\nSE概念",
-    "slug": "se概念251"
+    "slug": "se概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0252",
@@ -5289,7 +5585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念252\n\nSE概念",
-    "slug": "se概念252"
+    "slug": "se概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0253",
@@ -5310,7 +5607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念253\n\nSE概念",
-    "slug": "se概念253"
+    "slug": "se概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0254",
@@ -5331,7 +5629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念254\n\nSE概念",
-    "slug": "se概念254"
+    "slug": "se概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0255",
@@ -5352,7 +5651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念255\n\nSE概念",
-    "slug": "se概念255"
+    "slug": "se概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0256",
@@ -5373,7 +5673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念256\n\nSE概念",
-    "slug": "se概念256"
+    "slug": "se概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0257",
@@ -5394,7 +5695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念257\n\nSE概念",
-    "slug": "se概念257"
+    "slug": "se概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0258",
@@ -5415,7 +5717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念258\n\nSE概念",
-    "slug": "se概念258"
+    "slug": "se概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0259",
@@ -5436,7 +5739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念259\n\nSE概念",
-    "slug": "se概念259"
+    "slug": "se概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0260",
@@ -5457,7 +5761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念260\n\nSE概念",
-    "slug": "se概念260"
+    "slug": "se概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0261",
@@ -5478,7 +5783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念261\n\nSE概念",
-    "slug": "se概念261"
+    "slug": "se概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0262",
@@ -5499,7 +5805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念262\n\nSE概念",
-    "slug": "se概念262"
+    "slug": "se概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0263",
@@ -5520,7 +5827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念263\n\nSE概念",
-    "slug": "se概念263"
+    "slug": "se概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0264",
@@ -5541,7 +5849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念264\n\nSE概念",
-    "slug": "se概念264"
+    "slug": "se概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0265",
@@ -5562,7 +5871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念265\n\nSE概念",
-    "slug": "se概念265"
+    "slug": "se概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0266",
@@ -5583,7 +5893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念266\n\nSE概念",
-    "slug": "se概念266"
+    "slug": "se概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0267",
@@ -5604,7 +5915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念267\n\nSE概念",
-    "slug": "se概念267"
+    "slug": "se概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0268",
@@ -5625,7 +5937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念268\n\nSE概念",
-    "slug": "se概念268"
+    "slug": "se概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0269",
@@ -5646,7 +5959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念269\n\nSE概念",
-    "slug": "se概念269"
+    "slug": "se概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0270",
@@ -5667,7 +5981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念270\n\nSE概念",
-    "slug": "se概念270"
+    "slug": "se概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0271",
@@ -5688,7 +6003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念271\n\nSE概念",
-    "slug": "se概念271"
+    "slug": "se概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0272",
@@ -5709,7 +6025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念272\n\nSE概念",
-    "slug": "se概念272"
+    "slug": "se概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0273",
@@ -5730,7 +6047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念273\n\nSE概念",
-    "slug": "se概念273"
+    "slug": "se概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0274",
@@ -5751,7 +6069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念274\n\nSE概念",
-    "slug": "se概念274"
+    "slug": "se概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0275",
@@ -5772,7 +6091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念275\n\nSE概念",
-    "slug": "se概念275"
+    "slug": "se概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0276",
@@ -5793,7 +6113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念276\n\nSE概念",
-    "slug": "se概念276"
+    "slug": "se概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0277",
@@ -5814,7 +6135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念277\n\nSE概念",
-    "slug": "se概念277"
+    "slug": "se概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0278",
@@ -5835,7 +6157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念278\n\nSE概念",
-    "slug": "se概念278"
+    "slug": "se概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0279",
@@ -5856,7 +6179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念279\n\nSE概念",
-    "slug": "se概念279"
+    "slug": "se概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0280",
@@ -5877,7 +6201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念280\n\nSE概念",
-    "slug": "se概念280"
+    "slug": "se概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0281",
@@ -5898,7 +6223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念281\n\nSE概念",
-    "slug": "se概念281"
+    "slug": "se概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0282",
@@ -5919,7 +6245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念282\n\nSE概念",
-    "slug": "se概念282"
+    "slug": "se概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0283",
@@ -5940,7 +6267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念283\n\nSE概念",
-    "slug": "se概念283"
+    "slug": "se概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0284",
@@ -5961,7 +6289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念284\n\nSE概念",
-    "slug": "se概念284"
+    "slug": "se概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0285",
@@ -5982,7 +6311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念285\n\nSE概念",
-    "slug": "se概念285"
+    "slug": "se概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0286",
@@ -6003,7 +6333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念286\n\nSE概念",
-    "slug": "se概念286"
+    "slug": "se概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0287",
@@ -6024,7 +6355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念287\n\nSE概念",
-    "slug": "se概念287"
+    "slug": "se概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0288",
@@ -6045,7 +6377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念288\n\nSE概念",
-    "slug": "se概念288"
+    "slug": "se概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0289",
@@ -6066,7 +6399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念289\n\nSE概念",
-    "slug": "se概念289"
+    "slug": "se概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0290",
@@ -6087,7 +6421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念290\n\nSE概念",
-    "slug": "se概念290"
+    "slug": "se概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0291",
@@ -6108,7 +6443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念291\n\nSE概念",
-    "slug": "se概念291"
+    "slug": "se概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0292",
@@ -6129,7 +6465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念292\n\nSE概念",
-    "slug": "se概念292"
+    "slug": "se概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0293",
@@ -6150,7 +6487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念293\n\nSE概念",
-    "slug": "se概念293"
+    "slug": "se概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0294",
@@ -6171,7 +6509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念294\n\nSE概念",
-    "slug": "se概念294"
+    "slug": "se概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0295",
@@ -6192,7 +6531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念295\n\nSE概念",
-    "slug": "se概念295"
+    "slug": "se概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0296",
@@ -6213,7 +6553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念296\n\nSE概念",
-    "slug": "se概念296"
+    "slug": "se概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0297",
@@ -6234,7 +6575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念297\n\nSE概念",
-    "slug": "se概念297"
+    "slug": "se概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0298",
@@ -6255,7 +6597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念298\n\nSE概念",
-    "slug": "se概念298"
+    "slug": "se概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0299",
@@ -6276,7 +6619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念299\n\nSE概念",
-    "slug": "se概念299"
+    "slug": "se概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0300",
@@ -6297,7 +6641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念300\n\nSE概念",
-    "slug": "se概念300"
+    "slug": "se概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0301",
@@ -6318,7 +6663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念301\n\nSE概念",
-    "slug": "se概念301"
+    "slug": "se概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0302",
@@ -6339,7 +6685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念302\n\nSE概念",
-    "slug": "se概念302"
+    "slug": "se概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0303",
@@ -6360,7 +6707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念303\n\nSE概念",
-    "slug": "se概念303"
+    "slug": "se概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0304",
@@ -6381,7 +6729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念304\n\nSE概念",
-    "slug": "se概念304"
+    "slug": "se概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0305",
@@ -6402,7 +6751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念305\n\nSE概念",
-    "slug": "se概念305"
+    "slug": "se概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0306",
@@ -6423,7 +6773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念306\n\nSE概念",
-    "slug": "se概念306"
+    "slug": "se概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0307",
@@ -6444,7 +6795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念307\n\nSE概念",
-    "slug": "se概念307"
+    "slug": "se概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0308",
@@ -6465,7 +6817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念308\n\nSE概念",
-    "slug": "se概念308"
+    "slug": "se概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0309",
@@ -6486,7 +6839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念309\n\nSE概念",
-    "slug": "se概念309"
+    "slug": "se概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0310",
@@ -6507,7 +6861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念310\n\nSE概念",
-    "slug": "se概念310"
+    "slug": "se概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0311",
@@ -6528,7 +6883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念311\n\nSE概念",
-    "slug": "se概念311"
+    "slug": "se概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0312",
@@ -6549,7 +6905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念312\n\nSE概念",
-    "slug": "se概念312"
+    "slug": "se概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0313",
@@ -6570,7 +6927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念313\n\nSE概念",
-    "slug": "se概念313"
+    "slug": "se概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0314",
@@ -6591,7 +6949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念314\n\nSE概念",
-    "slug": "se概念314"
+    "slug": "se概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0315",
@@ -6612,7 +6971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念315\n\nSE概念",
-    "slug": "se概念315"
+    "slug": "se概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0316",
@@ -6633,7 +6993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念316\n\nSE概念",
-    "slug": "se概念316"
+    "slug": "se概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0317",
@@ -6654,7 +7015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念317\n\nSE概念",
-    "slug": "se概念317"
+    "slug": "se概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0318",
@@ -6675,7 +7037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念318\n\nSE概念",
-    "slug": "se概念318"
+    "slug": "se概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0319",
@@ -6696,7 +7059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念319\n\nSE概念",
-    "slug": "se概念319"
+    "slug": "se概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0320",
@@ -6717,7 +7081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念320\n\nSE概念",
-    "slug": "se概念320"
+    "slug": "se概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0321",
@@ -6738,7 +7103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念321\n\nSE概念",
-    "slug": "se概念321"
+    "slug": "se概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0322",
@@ -6759,7 +7125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念322\n\nSE概念",
-    "slug": "se概念322"
+    "slug": "se概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0323",
@@ -6780,7 +7147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念323\n\nSE概念",
-    "slug": "se概念323"
+    "slug": "se概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0324",
@@ -6801,7 +7169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念324\n\nSE概念",
-    "slug": "se概念324"
+    "slug": "se概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0325",
@@ -6822,7 +7191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念325\n\nSE概念",
-    "slug": "se概念325"
+    "slug": "se概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0326",
@@ -6843,7 +7213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念326\n\nSE概念",
-    "slug": "se概念326"
+    "slug": "se概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0327",
@@ -6864,7 +7235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念327\n\nSE概念",
-    "slug": "se概念327"
+    "slug": "se概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0328",
@@ -6885,7 +7257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念328\n\nSE概念",
-    "slug": "se概念328"
+    "slug": "se概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0329",
@@ -6906,7 +7279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念329\n\nSE概念",
-    "slug": "se概念329"
+    "slug": "se概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0330",
@@ -6927,7 +7301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念330\n\nSE概念",
-    "slug": "se概念330"
+    "slug": "se概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0331",
@@ -6948,7 +7323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念331\n\nSE概念",
-    "slug": "se概念331"
+    "slug": "se概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0332",
@@ -6969,7 +7345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念332\n\nSE概念",
-    "slug": "se概念332"
+    "slug": "se概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0333",
@@ -6990,7 +7367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念333\n\nSE概念",
-    "slug": "se概念333"
+    "slug": "se概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0334",
@@ -7011,7 +7389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念334\n\nSE概念",
-    "slug": "se概念334"
+    "slug": "se概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0335",
@@ -7032,7 +7411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念335\n\nSE概念",
-    "slug": "se概念335"
+    "slug": "se概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0336",
@@ -7053,7 +7433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念336\n\nSE概念",
-    "slug": "se概念336"
+    "slug": "se概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0337",
@@ -7074,7 +7455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念337\n\nSE概念",
-    "slug": "se概念337"
+    "slug": "se概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0338",
@@ -7095,7 +7477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念338\n\nSE概念",
-    "slug": "se概念338"
+    "slug": "se概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0339",
@@ -7116,7 +7499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念339\n\nSE概念",
-    "slug": "se概念339"
+    "slug": "se概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0340",
@@ -7137,7 +7521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念340\n\nSE概念",
-    "slug": "se概念340"
+    "slug": "se概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0341",
@@ -7158,7 +7543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念341\n\nSE概念",
-    "slug": "se概念341"
+    "slug": "se概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0342",
@@ -7179,7 +7565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念342\n\nSE概念",
-    "slug": "se概念342"
+    "slug": "se概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0343",
@@ -7200,7 +7587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念343\n\nSE概念",
-    "slug": "se概念343"
+    "slug": "se概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0344",
@@ -7221,7 +7609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念344\n\nSE概念",
-    "slug": "se概念344"
+    "slug": "se概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0345",
@@ -7242,7 +7631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念345\n\nSE概念",
-    "slug": "se概念345"
+    "slug": "se概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0346",
@@ -7263,7 +7653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念346\n\nSE概念",
-    "slug": "se概念346"
+    "slug": "se概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0347",
@@ -7284,7 +7675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念347\n\nSE概念",
-    "slug": "se概念347"
+    "slug": "se概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0348",
@@ -7305,7 +7697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念348\n\nSE概念",
-    "slug": "se概念348"
+    "slug": "se概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0349",
@@ -7326,7 +7719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念349\n\nSE概念",
-    "slug": "se概念349"
+    "slug": "se概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0350",
@@ -7347,7 +7741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念350\n\nSE概念",
-    "slug": "se概念350"
+    "slug": "se概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0351",
@@ -7368,7 +7763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念351\n\nSE概念",
-    "slug": "se概念351"
+    "slug": "se概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0352",
@@ -7389,7 +7785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念352\n\nSE概念",
-    "slug": "se概念352"
+    "slug": "se概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0353",
@@ -7410,7 +7807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念353\n\nSE概念",
-    "slug": "se概念353"
+    "slug": "se概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0354",
@@ -7431,7 +7829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念354\n\nSE概念",
-    "slug": "se概念354"
+    "slug": "se概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0355",
@@ -7452,7 +7851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念355\n\nSE概念",
-    "slug": "se概念355"
+    "slug": "se概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0356",
@@ -7473,7 +7873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念356\n\nSE概念",
-    "slug": "se概念356"
+    "slug": "se概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0357",
@@ -7494,7 +7895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念357\n\nSE概念",
-    "slug": "se概念357"
+    "slug": "se概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0358",
@@ -7515,7 +7917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念358\n\nSE概念",
-    "slug": "se概念358"
+    "slug": "se概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0359",
@@ -7536,7 +7939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念359\n\nSE概念",
-    "slug": "se概念359"
+    "slug": "se概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0360",
@@ -7557,7 +7961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念360\n\nSE概念",
-    "slug": "se概念360"
+    "slug": "se概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0361",
@@ -7578,7 +7983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念361\n\nSE概念",
-    "slug": "se概念361"
+    "slug": "se概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0362",
@@ -7599,7 +8005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念362\n\nSE概念",
-    "slug": "se概念362"
+    "slug": "se概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0363",
@@ -7620,7 +8027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念363\n\nSE概念",
-    "slug": "se概念363"
+    "slug": "se概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0364",
@@ -7641,7 +8049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念364\n\nSE概念",
-    "slug": "se概念364"
+    "slug": "se概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0365",
@@ -7662,7 +8071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念365\n\nSE概念",
-    "slug": "se概念365"
+    "slug": "se概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0366",
@@ -7683,7 +8093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念366\n\nSE概念",
-    "slug": "se概念366"
+    "slug": "se概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0367",
@@ -7704,7 +8115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念367\n\nSE概念",
-    "slug": "se概念367"
+    "slug": "se概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0368",
@@ -7725,7 +8137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念368\n\nSE概念",
-    "slug": "se概念368"
+    "slug": "se概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0369",
@@ -7746,7 +8159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念369\n\nSE概念",
-    "slug": "se概念369"
+    "slug": "se概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0370",
@@ -7767,7 +8181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念370\n\nSE概念",
-    "slug": "se概念370"
+    "slug": "se概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0371",
@@ -7788,7 +8203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念371\n\nSE概念",
-    "slug": "se概念371"
+    "slug": "se概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0372",
@@ -7809,7 +8225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念372\n\nSE概念",
-    "slug": "se概念372"
+    "slug": "se概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0373",
@@ -7830,7 +8247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念373\n\nSE概念",
-    "slug": "se概念373"
+    "slug": "se概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0374",
@@ -7851,7 +8269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念374\n\nSE概念",
-    "slug": "se概念374"
+    "slug": "se概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0375",
@@ -7872,7 +8291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念375\n\nSE概念",
-    "slug": "se概念375"
+    "slug": "se概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0376",
@@ -7893,7 +8313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念376\n\nSE概念",
-    "slug": "se概念376"
+    "slug": "se概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0377",
@@ -7914,7 +8335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念377\n\nSE概念",
-    "slug": "se概念377"
+    "slug": "se概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0378",
@@ -7935,7 +8357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念378\n\nSE概念",
-    "slug": "se概念378"
+    "slug": "se概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0379",
@@ -7956,7 +8379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念379\n\nSE概念",
-    "slug": "se概念379"
+    "slug": "se概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0380",
@@ -7977,7 +8401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念380\n\nSE概念",
-    "slug": "se概念380"
+    "slug": "se概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0381",
@@ -7998,7 +8423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念381\n\nSE概念",
-    "slug": "se概念381"
+    "slug": "se概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0382",
@@ -8019,7 +8445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念382\n\nSE概念",
-    "slug": "se概念382"
+    "slug": "se概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0383",
@@ -8040,7 +8467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念383\n\nSE概念",
-    "slug": "se概念383"
+    "slug": "se概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0384",
@@ -8061,7 +8489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念384\n\nSE概念",
-    "slug": "se概念384"
+    "slug": "se概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0385",
@@ -8082,7 +8511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念385\n\nSE概念",
-    "slug": "se概念385"
+    "slug": "se概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0386",
@@ -8103,7 +8533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念386\n\nSE概念",
-    "slug": "se概念386"
+    "slug": "se概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0387",
@@ -8124,7 +8555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念387\n\nSE概念",
-    "slug": "se概念387"
+    "slug": "se概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0388",
@@ -8145,7 +8577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念388\n\nSE概念",
-    "slug": "se概念388"
+    "slug": "se概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0389",
@@ -8166,7 +8599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念389\n\nSE概念",
-    "slug": "se概念389"
+    "slug": "se概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0390",
@@ -8187,7 +8621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念390\n\nSE概念",
-    "slug": "se概念390"
+    "slug": "se概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0391",
@@ -8208,7 +8643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念391\n\nSE概念",
-    "slug": "se概念391"
+    "slug": "se概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0392",
@@ -8229,7 +8665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念392\n\nSE概念",
-    "slug": "se概念392"
+    "slug": "se概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0393",
@@ -8250,7 +8687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念393\n\nSE概念",
-    "slug": "se概念393"
+    "slug": "se概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0394",
@@ -8271,7 +8709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念394\n\nSE概念",
-    "slug": "se概念394"
+    "slug": "se概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0395",
@@ -8292,7 +8731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念395\n\nSE概念",
-    "slug": "se概念395"
+    "slug": "se概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0396",
@@ -8313,7 +8753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念396\n\nSE概念",
-    "slug": "se概念396"
+    "slug": "se概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0397",
@@ -8334,7 +8775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念397\n\nSE概念",
-    "slug": "se概念397"
+    "slug": "se概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0398",
@@ -8355,7 +8797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念398\n\nSE概念",
-    "slug": "se概念398"
+    "slug": "se概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0399",
@@ -8376,7 +8819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念399\n\nSE概念",
-    "slug": "se概念399"
+    "slug": "se概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0400",
@@ -8397,7 +8841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念400\n\nSE概念",
-    "slug": "se概念400"
+    "slug": "se概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0401",
@@ -8418,7 +8863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念401\n\nSE概念",
-    "slug": "se概念401"
+    "slug": "se概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0402",
@@ -8439,7 +8885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念402\n\nSE概念",
-    "slug": "se概念402"
+    "slug": "se概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0403",
@@ -8460,7 +8907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念403\n\nSE概念",
-    "slug": "se概念403"
+    "slug": "se概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0404",
@@ -8481,7 +8929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念404\n\nSE概念",
-    "slug": "se概念404"
+    "slug": "se概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0405",
@@ -8502,7 +8951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念405\n\nSE概念",
-    "slug": "se概念405"
+    "slug": "se概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0406",
@@ -8523,7 +8973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念406\n\nSE概念",
-    "slug": "se概念406"
+    "slug": "se概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0407",
@@ -8544,7 +8995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念407\n\nSE概念",
-    "slug": "se概念407"
+    "slug": "se概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0408",
@@ -8565,7 +9017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念408\n\nSE概念",
-    "slug": "se概念408"
+    "slug": "se概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0409",
@@ -8586,7 +9039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念409\n\nSE概念",
-    "slug": "se概念409"
+    "slug": "se概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0410",
@@ -8607,7 +9061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念410\n\nSE概念",
-    "slug": "se概念410"
+    "slug": "se概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0411",
@@ -8628,7 +9083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念411\n\nSE概念",
-    "slug": "se概念411"
+    "slug": "se概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0412",
@@ -8649,7 +9105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念412\n\nSE概念",
-    "slug": "se概念412"
+    "slug": "se概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0413",
@@ -8670,7 +9127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念413\n\nSE概念",
-    "slug": "se概念413"
+    "slug": "se概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0414",
@@ -8691,7 +9149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念414\n\nSE概念",
-    "slug": "se概念414"
+    "slug": "se概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0415",
@@ -8712,7 +9171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念415\n\nSE概念",
-    "slug": "se概念415"
+    "slug": "se概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0416",
@@ -8733,7 +9193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念416\n\nSE概念",
-    "slug": "se概念416"
+    "slug": "se概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0417",
@@ -8754,7 +9215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念417\n\nSE概念",
-    "slug": "se概念417"
+    "slug": "se概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0418",
@@ -8775,7 +9237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念418\n\nSE概念",
-    "slug": "se概念418"
+    "slug": "se概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0419",
@@ -8796,7 +9259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念419\n\nSE概念",
-    "slug": "se概念419"
+    "slug": "se概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0420",
@@ -8817,7 +9281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念420\n\nSE概念",
-    "slug": "se概念420"
+    "slug": "se概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0421",
@@ -8838,7 +9303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念421\n\nSE概念",
-    "slug": "se概念421"
+    "slug": "se概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0422",
@@ -8859,7 +9325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念422\n\nSE概念",
-    "slug": "se概念422"
+    "slug": "se概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0423",
@@ -8880,7 +9347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念423\n\nSE概念",
-    "slug": "se概念423"
+    "slug": "se概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0424",
@@ -8901,7 +9369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念424\n\nSE概念",
-    "slug": "se概念424"
+    "slug": "se概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0425",
@@ -8922,7 +9391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念425\n\nSE概念",
-    "slug": "se概念425"
+    "slug": "se概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0426",
@@ -8943,7 +9413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念426\n\nSE概念",
-    "slug": "se概念426"
+    "slug": "se概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0427",
@@ -8964,7 +9435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念427\n\nSE概念",
-    "slug": "se概念427"
+    "slug": "se概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0428",
@@ -8985,7 +9457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念428\n\nSE概念",
-    "slug": "se概念428"
+    "slug": "se概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0429",
@@ -9006,7 +9479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念429\n\nSE概念",
-    "slug": "se概念429"
+    "slug": "se概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0430",
@@ -9027,7 +9501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念430\n\nSE概念",
-    "slug": "se概念430"
+    "slug": "se概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0431",
@@ -9048,7 +9523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念431\n\nSE概念",
-    "slug": "se概念431"
+    "slug": "se概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0432",
@@ -9069,7 +9545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念432\n\nSE概念",
-    "slug": "se概念432"
+    "slug": "se概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0433",
@@ -9090,7 +9567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念433\n\nSE概念",
-    "slug": "se概念433"
+    "slug": "se概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0434",
@@ -9111,7 +9589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念434\n\nSE概念",
-    "slug": "se概念434"
+    "slug": "se概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0435",
@@ -9132,7 +9611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念435\n\nSE概念",
-    "slug": "se概念435"
+    "slug": "se概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0436",
@@ -9153,7 +9633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念436\n\nSE概念",
-    "slug": "se概念436"
+    "slug": "se概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0437",
@@ -9174,7 +9655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念437\n\nSE概念",
-    "slug": "se概念437"
+    "slug": "se概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0438",
@@ -9195,7 +9677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念438\n\nSE概念",
-    "slug": "se概念438"
+    "slug": "se概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0439",
@@ -9216,7 +9699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念439\n\nSE概念",
-    "slug": "se概念439"
+    "slug": "se概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0440",
@@ -9237,7 +9721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念440\n\nSE概念",
-    "slug": "se概念440"
+    "slug": "se概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0441",
@@ -9258,7 +9743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念441\n\nSE概念",
-    "slug": "se概念441"
+    "slug": "se概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0442",
@@ -9279,7 +9765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念442\n\nSE概念",
-    "slug": "se概念442"
+    "slug": "se概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0443",
@@ -9300,7 +9787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念443\n\nSE概念",
-    "slug": "se概念443"
+    "slug": "se概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0444",
@@ -9321,7 +9809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念444\n\nSE概念",
-    "slug": "se概念444"
+    "slug": "se概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0445",
@@ -9342,7 +9831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念445\n\nSE概念",
-    "slug": "se概念445"
+    "slug": "se概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0446",
@@ -9363,7 +9853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念446\n\nSE概念",
-    "slug": "se概念446"
+    "slug": "se概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0447",
@@ -9384,7 +9875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念447\n\nSE概念",
-    "slug": "se概念447"
+    "slug": "se概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0448",
@@ -9405,7 +9897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念448\n\nSE概念",
-    "slug": "se概念448"
+    "slug": "se概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0449",
@@ -9426,7 +9919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念449\n\nSE概念",
-    "slug": "se概念449"
+    "slug": "se概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0450",
@@ -9447,7 +9941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念450\n\nSE概念",
-    "slug": "se概念450"
+    "slug": "se概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0451",
@@ -9468,7 +9963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念451\n\nSE概念",
-    "slug": "se概念451"
+    "slug": "se概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0452",
@@ -9489,7 +9985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念452\n\nSE概念",
-    "slug": "se概念452"
+    "slug": "se概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0453",
@@ -9510,7 +10007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念453\n\nSE概念",
-    "slug": "se概念453"
+    "slug": "se概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0454",
@@ -9531,7 +10029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念454\n\nSE概念",
-    "slug": "se概念454"
+    "slug": "se概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0455",
@@ -9552,7 +10051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念455\n\nSE概念",
-    "slug": "se概念455"
+    "slug": "se概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0456",
@@ -9573,7 +10073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念456\n\nSE概念",
-    "slug": "se概念456"
+    "slug": "se概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0457",
@@ -9594,7 +10095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念457\n\nSE概念",
-    "slug": "se概念457"
+    "slug": "se概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0458",
@@ -9615,7 +10117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念458\n\nSE概念",
-    "slug": "se概念458"
+    "slug": "se概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0459",
@@ -9636,7 +10139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念459\n\nSE概念",
-    "slug": "se概念459"
+    "slug": "se概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0460",
@@ -9657,7 +10161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念460\n\nSE概念",
-    "slug": "se概念460"
+    "slug": "se概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0461",
@@ -9678,7 +10183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念461\n\nSE概念",
-    "slug": "se概念461"
+    "slug": "se概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0462",
@@ -9699,7 +10205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念462\n\nSE概念",
-    "slug": "se概念462"
+    "slug": "se概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0463",
@@ -9720,7 +10227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念463\n\nSE概念",
-    "slug": "se概念463"
+    "slug": "se概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0464",
@@ -9741,7 +10249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念464\n\nSE概念",
-    "slug": "se概念464"
+    "slug": "se概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0465",
@@ -9762,7 +10271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念465\n\nSE概念",
-    "slug": "se概念465"
+    "slug": "se概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0466",
@@ -9783,7 +10293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念466\n\nSE概念",
-    "slug": "se概念466"
+    "slug": "se概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0467",
@@ -9804,7 +10315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念467\n\nSE概念",
-    "slug": "se概念467"
+    "slug": "se概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0468",
@@ -9825,7 +10337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念468\n\nSE概念",
-    "slug": "se概念468"
+    "slug": "se概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0469",
@@ -9846,7 +10359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念469\n\nSE概念",
-    "slug": "se概念469"
+    "slug": "se概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0470",
@@ -9867,7 +10381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念470\n\nSE概念",
-    "slug": "se概念470"
+    "slug": "se概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0471",
@@ -9888,7 +10403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念471\n\nSE概念",
-    "slug": "se概念471"
+    "slug": "se概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0472",
@@ -9909,7 +10425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念472\n\nSE概念",
-    "slug": "se概念472"
+    "slug": "se概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0473",
@@ -9930,7 +10447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念473\n\nSE概念",
-    "slug": "se概念473"
+    "slug": "se概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0474",
@@ -9951,7 +10469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念474\n\nSE概念",
-    "slug": "se概念474"
+    "slug": "se概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0475",
@@ -9972,7 +10491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念475\n\nSE概念",
-    "slug": "se概念475"
+    "slug": "se概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0476",
@@ -9993,7 +10513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念476\n\nSE概念",
-    "slug": "se概念476"
+    "slug": "se概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0477",
@@ -10014,7 +10535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念477\n\nSE概念",
-    "slug": "se概念477"
+    "slug": "se概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0478",
@@ -10035,7 +10557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念478\n\nSE概念",
-    "slug": "se概念478"
+    "slug": "se概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0479",
@@ -10056,7 +10579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念479\n\nSE概念",
-    "slug": "se概念479"
+    "slug": "se概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0480",
@@ -10077,7 +10601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念480\n\nSE概念",
-    "slug": "se概念480"
+    "slug": "se概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0481",
@@ -10098,7 +10623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念481\n\nSE概念",
-    "slug": "se概念481"
+    "slug": "se概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0482",
@@ -10119,7 +10645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念482\n\nSE概念",
-    "slug": "se概念482"
+    "slug": "se概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0483",
@@ -10140,7 +10667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念483\n\nSE概念",
-    "slug": "se概念483"
+    "slug": "se概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0484",
@@ -10161,7 +10689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念484\n\nSE概念",
-    "slug": "se概念484"
+    "slug": "se概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0485",
@@ -10182,7 +10711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念485\n\nSE概念",
-    "slug": "se概念485"
+    "slug": "se概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0486",
@@ -10203,7 +10733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念486\n\nSE概念",
-    "slug": "se概念486"
+    "slug": "se概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0487",
@@ -10224,7 +10755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念487\n\nSE概念",
-    "slug": "se概念487"
+    "slug": "se概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0488",
@@ -10245,7 +10777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念488\n\nSE概念",
-    "slug": "se概念488"
+    "slug": "se概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0489",
@@ -10266,7 +10799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念489\n\nSE概念",
-    "slug": "se概念489"
+    "slug": "se概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0490",
@@ -10287,7 +10821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念490\n\nSE概念",
-    "slug": "se概念490"
+    "slug": "se概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0491",
@@ -10308,7 +10843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念491\n\nSE概念",
-    "slug": "se概念491"
+    "slug": "se概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0492",
@@ -10329,7 +10865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念492\n\nSE概念",
-    "slug": "se概念492"
+    "slug": "se概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0493",
@@ -10350,7 +10887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念493\n\nSE概念",
-    "slug": "se概念493"
+    "slug": "se概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0494",
@@ -10371,7 +10909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念494\n\nSE概念",
-    "slug": "se概念494"
+    "slug": "se概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0495",
@@ -10392,7 +10931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念495\n\nSE概念",
-    "slug": "se概念495"
+    "slug": "se概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0496",
@@ -10413,7 +10953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念496\n\nSE概念",
-    "slug": "se概念496"
+    "slug": "se概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0497",
@@ -10434,7 +10975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念497\n\nSE概念",
-    "slug": "se概念497"
+    "slug": "se概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0498",
@@ -10455,7 +10997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念498\n\nSE概念",
-    "slug": "se概念498"
+    "slug": "se概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0499",
@@ -10476,7 +11019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念499\n\nSE概念",
-    "slug": "se概念499"
+    "slug": "se概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0500",
@@ -10497,7 +11041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念500\n\nSE概念",
-    "slug": "se概念500"
+    "slug": "se概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0501",
@@ -10518,7 +11063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念501\n\nSE概念",
-    "slug": "se概念501"
+    "slug": "se概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0502",
@@ -10539,7 +11085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念502\n\nSE概念",
-    "slug": "se概念502"
+    "slug": "se概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0503",
@@ -10560,7 +11107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念503\n\nSE概念",
-    "slug": "se概念503"
+    "slug": "se概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0504",
@@ -10581,7 +11129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念504\n\nSE概念",
-    "slug": "se概念504"
+    "slug": "se概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0505",
@@ -10602,7 +11151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念505\n\nSE概念",
-    "slug": "se概念505"
+    "slug": "se概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0506",
@@ -10623,7 +11173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念506\n\nSE概念",
-    "slug": "se概念506"
+    "slug": "se概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0507",
@@ -10644,7 +11195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念507\n\nSE概念",
-    "slug": "se概念507"
+    "slug": "se概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0508",
@@ -10665,7 +11217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念508\n\nSE概念",
-    "slug": "se概念508"
+    "slug": "se概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0509",
@@ -10686,7 +11239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念509\n\nSE概念",
-    "slug": "se概念509"
+    "slug": "se概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0510",
@@ -10707,7 +11261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念510\n\nSE概念",
-    "slug": "se概念510"
+    "slug": "se概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0511",
@@ -10728,7 +11283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念511\n\nSE概念",
-    "slug": "se概念511"
+    "slug": "se概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0512",
@@ -10749,7 +11305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念512\n\nSE概念",
-    "slug": "se概念512"
+    "slug": "se概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0513",
@@ -10770,7 +11327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念513\n\nSE概念",
-    "slug": "se概念513"
+    "slug": "se概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0514",
@@ -10791,7 +11349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念514\n\nSE概念",
-    "slug": "se概念514"
+    "slug": "se概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0515",
@@ -10812,7 +11371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念515\n\nSE概念",
-    "slug": "se概念515"
+    "slug": "se概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0516",
@@ -10833,7 +11393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念516\n\nSE概念",
-    "slug": "se概念516"
+    "slug": "se概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0517",
@@ -10854,7 +11415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念517\n\nSE概念",
-    "slug": "se概念517"
+    "slug": "se概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0518",
@@ -10875,7 +11437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念518\n\nSE概念",
-    "slug": "se概念518"
+    "slug": "se概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0519",
@@ -10896,7 +11459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念519\n\nSE概念",
-    "slug": "se概念519"
+    "slug": "se概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0520",
@@ -10917,7 +11481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念520\n\nSE概念",
-    "slug": "se概念520"
+    "slug": "se概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0521",
@@ -10938,7 +11503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念521\n\nSE概念",
-    "slug": "se概念521"
+    "slug": "se概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0522",
@@ -10959,7 +11525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念522\n\nSE概念",
-    "slug": "se概念522"
+    "slug": "se概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0523",
@@ -10980,7 +11547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念523\n\nSE概念",
-    "slug": "se概念523"
+    "slug": "se概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0524",
@@ -11001,7 +11569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念524\n\nSE概念",
-    "slug": "se概念524"
+    "slug": "se概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0525",
@@ -11022,7 +11591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念525\n\nSE概念",
-    "slug": "se概念525"
+    "slug": "se概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0526",
@@ -11043,7 +11613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念526\n\nSE概念",
-    "slug": "se概念526"
+    "slug": "se概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0527",
@@ -11064,7 +11635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念527\n\nSE概念",
-    "slug": "se概念527"
+    "slug": "se概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0528",
@@ -11085,7 +11657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念528\n\nSE概念",
-    "slug": "se概念528"
+    "slug": "se概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0529",
@@ -11106,7 +11679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念529\n\nSE概念",
-    "slug": "se概念529"
+    "slug": "se概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0530",
@@ -11127,7 +11701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念530\n\nSE概念",
-    "slug": "se概念530"
+    "slug": "se概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0531",
@@ -11148,7 +11723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念531\n\nSE概念",
-    "slug": "se概念531"
+    "slug": "se概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0532",
@@ -11169,7 +11745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念532\n\nSE概念",
-    "slug": "se概念532"
+    "slug": "se概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0533",
@@ -11190,7 +11767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念533\n\nSE概念",
-    "slug": "se概念533"
+    "slug": "se概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0534",
@@ -11211,7 +11789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念534\n\nSE概念",
-    "slug": "se概念534"
+    "slug": "se概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0535",
@@ -11232,7 +11811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念535\n\nSE概念",
-    "slug": "se概念535"
+    "slug": "se概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0536",
@@ -11253,7 +11833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念536\n\nSE概念",
-    "slug": "se概念536"
+    "slug": "se概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0537",
@@ -11274,7 +11855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念537\n\nSE概念",
-    "slug": "se概念537"
+    "slug": "se概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0538",
@@ -11295,7 +11877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念538\n\nSE概念",
-    "slug": "se概念538"
+    "slug": "se概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0539",
@@ -11316,7 +11899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念539\n\nSE概念",
-    "slug": "se概念539"
+    "slug": "se概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0540",
@@ -11337,7 +11921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念540\n\nSE概念",
-    "slug": "se概念540"
+    "slug": "se概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0541",
@@ -11358,7 +11943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念541\n\nSE概念",
-    "slug": "se概念541"
+    "slug": "se概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0542",
@@ -11379,7 +11965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念542\n\nSE概念",
-    "slug": "se概念542"
+    "slug": "se概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0543",
@@ -11400,7 +11987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念543\n\nSE概念",
-    "slug": "se概念543"
+    "slug": "se概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0544",
@@ -11421,7 +12009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念544\n\nSE概念",
-    "slug": "se概念544"
+    "slug": "se概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0545",
@@ -11442,7 +12031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念545\n\nSE概念",
-    "slug": "se概念545"
+    "slug": "se概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0546",
@@ -11463,7 +12053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念546\n\nSE概念",
-    "slug": "se概念546"
+    "slug": "se概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0547",
@@ -11484,7 +12075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念547\n\nSE概念",
-    "slug": "se概念547"
+    "slug": "se概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0548",
@@ -11505,7 +12097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念548\n\nSE概念",
-    "slug": "se概念548"
+    "slug": "se概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0549",
@@ -11526,7 +12119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念549\n\nSE概念",
-    "slug": "se概念549"
+    "slug": "se概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0550",
@@ -11547,7 +12141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念550\n\nSE概念",
-    "slug": "se概念550"
+    "slug": "se概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0551",
@@ -11568,7 +12163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念551\n\nSE概念",
-    "slug": "se概念551"
+    "slug": "se概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0552",
@@ -11589,7 +12185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念552\n\nSE概念",
-    "slug": "se概念552"
+    "slug": "se概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0553",
@@ -11610,7 +12207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念553\n\nSE概念",
-    "slug": "se概念553"
+    "slug": "se概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0554",
@@ -11631,7 +12229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念554\n\nSE概念",
-    "slug": "se概念554"
+    "slug": "se概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0555",
@@ -11652,7 +12251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念555\n\nSE概念",
-    "slug": "se概念555"
+    "slug": "se概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0556",
@@ -11673,7 +12273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念556\n\nSE概念",
-    "slug": "se概念556"
+    "slug": "se概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0557",
@@ -11694,7 +12295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念557\n\nSE概念",
-    "slug": "se概念557"
+    "slug": "se概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0558",
@@ -11715,7 +12317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念558\n\nSE概念",
-    "slug": "se概念558"
+    "slug": "se概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0559",
@@ -11736,7 +12339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念559\n\nSE概念",
-    "slug": "se概念559"
+    "slug": "se概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0560",
@@ -11757,7 +12361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念560\n\nSE概念",
-    "slug": "se概念560"
+    "slug": "se概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0561",
@@ -11778,7 +12383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念561\n\nSE概念",
-    "slug": "se概念561"
+    "slug": "se概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0562",
@@ -11799,7 +12405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念562\n\nSE概念",
-    "slug": "se概念562"
+    "slug": "se概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0563",
@@ -11820,7 +12427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念563\n\nSE概念",
-    "slug": "se概念563"
+    "slug": "se概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0564",
@@ -11841,7 +12449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念564\n\nSE概念",
-    "slug": "se概念564"
+    "slug": "se概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0565",
@@ -11862,7 +12471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念565\n\nSE概念",
-    "slug": "se概念565"
+    "slug": "se概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0566",
@@ -11883,7 +12493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念566\n\nSE概念",
-    "slug": "se概念566"
+    "slug": "se概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0567",
@@ -11904,7 +12515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念567\n\nSE概念",
-    "slug": "se概念567"
+    "slug": "se概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0568",
@@ -11925,7 +12537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念568\n\nSE概念",
-    "slug": "se概念568"
+    "slug": "se概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0569",
@@ -11946,7 +12559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念569\n\nSE概念",
-    "slug": "se概念569"
+    "slug": "se概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0570",
@@ -11967,7 +12581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念570\n\nSE概念",
-    "slug": "se概念570"
+    "slug": "se概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0571",
@@ -11988,7 +12603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念571\n\nSE概念",
-    "slug": "se概念571"
+    "slug": "se概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0572",
@@ -12009,7 +12625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念572\n\nSE概念",
-    "slug": "se概念572"
+    "slug": "se概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0573",
@@ -12030,7 +12647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念573\n\nSE概念",
-    "slug": "se概念573"
+    "slug": "se概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0574",
@@ -12051,7 +12669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念574\n\nSE概念",
-    "slug": "se概念574"
+    "slug": "se概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0575",
@@ -12072,7 +12691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念575\n\nSE概念",
-    "slug": "se概念575"
+    "slug": "se概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0576",
@@ -12093,7 +12713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念576\n\nSE概念",
-    "slug": "se概念576"
+    "slug": "se概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0577",
@@ -12114,7 +12735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念577\n\nSE概念",
-    "slug": "se概念577"
+    "slug": "se概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0578",
@@ -12135,7 +12757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念578\n\nSE概念",
-    "slug": "se概念578"
+    "slug": "se概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0579",
@@ -12156,7 +12779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念579\n\nSE概念",
-    "slug": "se概念579"
+    "slug": "se概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0580",
@@ -12177,7 +12801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念580\n\nSE概念",
-    "slug": "se概念580"
+    "slug": "se概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0581",
@@ -12198,7 +12823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念581\n\nSE概念",
-    "slug": "se概念581"
+    "slug": "se概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0582",
@@ -12219,7 +12845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念582\n\nSE概念",
-    "slug": "se概念582"
+    "slug": "se概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0583",
@@ -12240,7 +12867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念583\n\nSE概念",
-    "slug": "se概念583"
+    "slug": "se概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0584",
@@ -12261,7 +12889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念584\n\nSE概念",
-    "slug": "se概念584"
+    "slug": "se概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0585",
@@ -12282,7 +12911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念585\n\nSE概念",
-    "slug": "se概念585"
+    "slug": "se概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0586",
@@ -12303,7 +12933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念586\n\nSE概念",
-    "slug": "se概念586"
+    "slug": "se概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0587",
@@ -12324,7 +12955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念587\n\nSE概念",
-    "slug": "se概念587"
+    "slug": "se概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0588",
@@ -12345,7 +12977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念588\n\nSE概念",
-    "slug": "se概念588"
+    "slug": "se概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0589",
@@ -12366,7 +12999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念589\n\nSE概念",
-    "slug": "se概念589"
+    "slug": "se概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0590",
@@ -12387,7 +13021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念590\n\nSE概念",
-    "slug": "se概念590"
+    "slug": "se概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0591",
@@ -12408,7 +13043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念591\n\nSE概念",
-    "slug": "se概念591"
+    "slug": "se概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0592",
@@ -12429,7 +13065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念592\n\nSE概念",
-    "slug": "se概念592"
+    "slug": "se概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0593",
@@ -12450,7 +13087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念593\n\nSE概念",
-    "slug": "se概念593"
+    "slug": "se概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0594",
@@ -12471,7 +13109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念594\n\nSE概念",
-    "slug": "se概念594"
+    "slug": "se概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0595",
@@ -12492,7 +13131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念595\n\nSE概念",
-    "slug": "se概念595"
+    "slug": "se概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0596",
@@ -12513,7 +13153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念596\n\nSE概念",
-    "slug": "se概念596"
+    "slug": "se概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0597",
@@ -12534,7 +13175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念597\n\nSE概念",
-    "slug": "se概念597"
+    "slug": "se概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0598",
@@ -12555,7 +13197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念598\n\nSE概念",
-    "slug": "se概念598"
+    "slug": "se概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0599",
@@ -12576,7 +13219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念599\n\nSE概念",
-    "slug": "se概念599"
+    "slug": "se概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0600",
@@ -12597,7 +13241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念600\n\nSE概念",
-    "slug": "se概念600"
+    "slug": "se概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0601",
@@ -12618,7 +13263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念601\n\nSE概念",
-    "slug": "se概念601"
+    "slug": "se概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0602",
@@ -12639,7 +13285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念602\n\nSE概念",
-    "slug": "se概念602"
+    "slug": "se概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0603",
@@ -12660,7 +13307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念603\n\nSE概念",
-    "slug": "se概念603"
+    "slug": "se概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0604",
@@ -12681,7 +13329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念604\n\nSE概念",
-    "slug": "se概念604"
+    "slug": "se概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0605",
@@ -12702,7 +13351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念605\n\nSE概念",
-    "slug": "se概念605"
+    "slug": "se概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0606",
@@ -12723,7 +13373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念606\n\nSE概念",
-    "slug": "se概念606"
+    "slug": "se概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0607",
@@ -12744,7 +13395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念607\n\nSE概念",
-    "slug": "se概念607"
+    "slug": "se概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0608",
@@ -12765,7 +13417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念608\n\nSE概念",
-    "slug": "se概念608"
+    "slug": "se概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0609",
@@ -12786,7 +13439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念609\n\nSE概念",
-    "slug": "se概念609"
+    "slug": "se概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0610",
@@ -12807,7 +13461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念610\n\nSE概念",
-    "slug": "se概念610"
+    "slug": "se概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0611",
@@ -12828,7 +13483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念611\n\nSE概念",
-    "slug": "se概念611"
+    "slug": "se概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0612",
@@ -12849,7 +13505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念612\n\nSE概念",
-    "slug": "se概念612"
+    "slug": "se概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0613",
@@ -12870,7 +13527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念613\n\nSE概念",
-    "slug": "se概念613"
+    "slug": "se概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0614",
@@ -12891,7 +13549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念614\n\nSE概念",
-    "slug": "se概念614"
+    "slug": "se概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0615",
@@ -12912,7 +13571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念615\n\nSE概念",
-    "slug": "se概念615"
+    "slug": "se概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0616",
@@ -12933,7 +13593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念616\n\nSE概念",
-    "slug": "se概念616"
+    "slug": "se概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0617",
@@ -12954,7 +13615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念617\n\nSE概念",
-    "slug": "se概念617"
+    "slug": "se概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0618",
@@ -12975,7 +13637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念618\n\nSE概念",
-    "slug": "se概念618"
+    "slug": "se概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0619",
@@ -12996,7 +13659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念619\n\nSE概念",
-    "slug": "se概念619"
+    "slug": "se概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0620",
@@ -13017,7 +13681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念620\n\nSE概念",
-    "slug": "se概念620"
+    "slug": "se概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0621",
@@ -13038,7 +13703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念621\n\nSE概念",
-    "slug": "se概念621"
+    "slug": "se概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0622",
@@ -13059,7 +13725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念622\n\nSE概念",
-    "slug": "se概念622"
+    "slug": "se概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0623",
@@ -13080,7 +13747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念623\n\nSE概念",
-    "slug": "se概念623"
+    "slug": "se概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0624",
@@ -13101,7 +13769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念624\n\nSE概念",
-    "slug": "se概念624"
+    "slug": "se概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0625",
@@ -13122,7 +13791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念625\n\nSE概念",
-    "slug": "se概念625"
+    "slug": "se概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0626",
@@ -13143,7 +13813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念626\n\nSE概念",
-    "slug": "se概念626"
+    "slug": "se概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0627",
@@ -13164,7 +13835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念627\n\nSE概念",
-    "slug": "se概念627"
+    "slug": "se概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0628",
@@ -13185,7 +13857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念628\n\nSE概念",
-    "slug": "se概念628"
+    "slug": "se概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0629",
@@ -13206,7 +13879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念629\n\nSE概念",
-    "slug": "se概念629"
+    "slug": "se概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0630",
@@ -13227,7 +13901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念630\n\nSE概念",
-    "slug": "se概念630"
+    "slug": "se概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0631",
@@ -13248,7 +13923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念631\n\nSE概念",
-    "slug": "se概念631"
+    "slug": "se概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0632",
@@ -13269,7 +13945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念632\n\nSE概念",
-    "slug": "se概念632"
+    "slug": "se概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0633",
@@ -13290,7 +13967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念633\n\nSE概念",
-    "slug": "se概念633"
+    "slug": "se概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0634",
@@ -13311,7 +13989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念634\n\nSE概念",
-    "slug": "se概念634"
+    "slug": "se概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0635",
@@ -13332,7 +14011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念635\n\nSE概念",
-    "slug": "se概念635"
+    "slug": "se概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0636",
@@ -13353,7 +14033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念636\n\nSE概念",
-    "slug": "se概念636"
+    "slug": "se概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0637",
@@ -13374,7 +14055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念637\n\nSE概念",
-    "slug": "se概念637"
+    "slug": "se概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0638",
@@ -13395,7 +14077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念638\n\nSE概念",
-    "slug": "se概念638"
+    "slug": "se概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0639",
@@ -13416,7 +14099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念639\n\nSE概念",
-    "slug": "se概念639"
+    "slug": "se概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0640",
@@ -13437,7 +14121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念640\n\nSE概念",
-    "slug": "se概念640"
+    "slug": "se概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0641",
@@ -13458,7 +14143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念641\n\nSE概念",
-    "slug": "se概念641"
+    "slug": "se概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0642",
@@ -13479,7 +14165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念642\n\nSE概念",
-    "slug": "se概念642"
+    "slug": "se概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0643",
@@ -13500,7 +14187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念643\n\nSE概念",
-    "slug": "se概念643"
+    "slug": "se概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0644",
@@ -13521,7 +14209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念644\n\nSE概念",
-    "slug": "se概念644"
+    "slug": "se概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0645",
@@ -13542,7 +14231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念645\n\nSE概念",
-    "slug": "se概念645"
+    "slug": "se概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0646",
@@ -13563,7 +14253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念646\n\nSE概念",
-    "slug": "se概念646"
+    "slug": "se概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0647",
@@ -13584,7 +14275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念647\n\nSE概念",
-    "slug": "se概念647"
+    "slug": "se概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0648",
@@ -13605,7 +14297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念648\n\nSE概念",
-    "slug": "se概念648"
+    "slug": "se概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0649",
@@ -13626,7 +14319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念649\n\nSE概念",
-    "slug": "se概念649"
+    "slug": "se概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0650",
@@ -13647,7 +14341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念650\n\nSE概念",
-    "slug": "se概念650"
+    "slug": "se概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0651",
@@ -13668,7 +14363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念651\n\nSE概念",
-    "slug": "se概念651"
+    "slug": "se概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0652",
@@ -13689,7 +14385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念652\n\nSE概念",
-    "slug": "se概念652"
+    "slug": "se概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0653",
@@ -13710,7 +14407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念653\n\nSE概念",
-    "slug": "se概念653"
+    "slug": "se概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0654",
@@ -13731,7 +14429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念654\n\nSE概念",
-    "slug": "se概念654"
+    "slug": "se概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0655",
@@ -13752,7 +14451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念655\n\nSE概念",
-    "slug": "se概念655"
+    "slug": "se概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0656",
@@ -13773,7 +14473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念656\n\nSE概念",
-    "slug": "se概念656"
+    "slug": "se概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0657",
@@ -13794,7 +14495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念657\n\nSE概念",
-    "slug": "se概念657"
+    "slug": "se概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0658",
@@ -13815,7 +14517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念658\n\nSE概念",
-    "slug": "se概念658"
+    "slug": "se概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0659",
@@ -13836,7 +14539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念659\n\nSE概念",
-    "slug": "se概念659"
+    "slug": "se概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0660",
@@ -13857,7 +14561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念660\n\nSE概念",
-    "slug": "se概念660"
+    "slug": "se概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0661",
@@ -13878,7 +14583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念661\n\nSE概念",
-    "slug": "se概念661"
+    "slug": "se概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0662",
@@ -13899,7 +14605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念662\n\nSE概念",
-    "slug": "se概念662"
+    "slug": "se概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0663",
@@ -13920,7 +14627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念663\n\nSE概念",
-    "slug": "se概念663"
+    "slug": "se概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0664",
@@ -13941,7 +14649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念664\n\nSE概念",
-    "slug": "se概念664"
+    "slug": "se概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0665",
@@ -13962,7 +14671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念665\n\nSE概念",
-    "slug": "se概念665"
+    "slug": "se概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0666",
@@ -13983,7 +14693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念666\n\nSE概念",
-    "slug": "se概念666"
+    "slug": "se概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0667",
@@ -14004,7 +14715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念667\n\nSE概念",
-    "slug": "se概念667"
+    "slug": "se概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0668",
@@ -14025,7 +14737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念668\n\nSE概念",
-    "slug": "se概念668"
+    "slug": "se概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0669",
@@ -14046,7 +14759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念669\n\nSE概念",
-    "slug": "se概念669"
+    "slug": "se概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0670",
@@ -14067,7 +14781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念670\n\nSE概念",
-    "slug": "se概念670"
+    "slug": "se概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0671",
@@ -14088,7 +14803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念671\n\nSE概念",
-    "slug": "se概念671"
+    "slug": "se概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0672",
@@ -14109,7 +14825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念672\n\nSE概念",
-    "slug": "se概念672"
+    "slug": "se概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0673",
@@ -14130,7 +14847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念673\n\nSE概念",
-    "slug": "se概念673"
+    "slug": "se概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0674",
@@ -14151,7 +14869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念674\n\nSE概念",
-    "slug": "se概念674"
+    "slug": "se概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0675",
@@ -14172,7 +14891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念675\n\nSE概念",
-    "slug": "se概念675"
+    "slug": "se概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0676",
@@ -14193,7 +14913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念676\n\nSE概念",
-    "slug": "se概念676"
+    "slug": "se概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0677",
@@ -14214,7 +14935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念677\n\nSE概念",
-    "slug": "se概念677"
+    "slug": "se概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0678",
@@ -14235,7 +14957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念678\n\nSE概念",
-    "slug": "se概念678"
+    "slug": "se概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0679",
@@ -14256,7 +14979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念679\n\nSE概念",
-    "slug": "se概念679"
+    "slug": "se概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0680",
@@ -14277,7 +15001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念680\n\nSE概念",
-    "slug": "se概念680"
+    "slug": "se概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0681",
@@ -14298,7 +15023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念681\n\nSE概念",
-    "slug": "se概念681"
+    "slug": "se概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0682",
@@ -14319,7 +15045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念682\n\nSE概念",
-    "slug": "se概念682"
+    "slug": "se概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0683",
@@ -14340,7 +15067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念683\n\nSE概念",
-    "slug": "se概念683"
+    "slug": "se概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0684",
@@ -14361,7 +15089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念684\n\nSE概念",
-    "slug": "se概念684"
+    "slug": "se概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0685",
@@ -14382,7 +15111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念685\n\nSE概念",
-    "slug": "se概念685"
+    "slug": "se概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0686",
@@ -14403,7 +15133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念686\n\nSE概念",
-    "slug": "se概念686"
+    "slug": "se概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0687",
@@ -14424,7 +15155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念687\n\nSE概念",
-    "slug": "se概念687"
+    "slug": "se概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0688",
@@ -14445,7 +15177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念688\n\nSE概念",
-    "slug": "se概念688"
+    "slug": "se概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0689",
@@ -14466,7 +15199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念689\n\nSE概念",
-    "slug": "se概念689"
+    "slug": "se概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0690",
@@ -14487,7 +15221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念690\n\nSE概念",
-    "slug": "se概念690"
+    "slug": "se概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0691",
@@ -14508,7 +15243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念691\n\nSE概念",
-    "slug": "se概念691"
+    "slug": "se概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0692",
@@ -14529,7 +15265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念692\n\nSE概念",
-    "slug": "se概念692"
+    "slug": "se概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0693",
@@ -14550,7 +15287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念693\n\nSE概念",
-    "slug": "se概念693"
+    "slug": "se概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0694",
@@ -14571,7 +15309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念694\n\nSE概念",
-    "slug": "se概念694"
+    "slug": "se概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0695",
@@ -14592,7 +15331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念695\n\nSE概念",
-    "slug": "se概念695"
+    "slug": "se概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0696",
@@ -14613,7 +15353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念696\n\nSE概念",
-    "slug": "se概念696"
+    "slug": "se概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0697",
@@ -14634,7 +15375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念697\n\nSE概念",
-    "slug": "se概念697"
+    "slug": "se概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0698",
@@ -14655,7 +15397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念698\n\nSE概念",
-    "slug": "se概念698"
+    "slug": "se概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0699",
@@ -14676,7 +15419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念699\n\nSE概念",
-    "slug": "se概念699"
+    "slug": "se概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0700",
@@ -14697,7 +15441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念700\n\nSE概念",
-    "slug": "se概念700"
+    "slug": "se概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0701",
@@ -14718,7 +15463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念701\n\nSE概念",
-    "slug": "se概念701"
+    "slug": "se概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0702",
@@ -14739,7 +15485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念702\n\nSE概念",
-    "slug": "se概念702"
+    "slug": "se概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0703",
@@ -14760,7 +15507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念703\n\nSE概念",
-    "slug": "se概念703"
+    "slug": "se概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0704",
@@ -14781,7 +15529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念704\n\nSE概念",
-    "slug": "se概念704"
+    "slug": "se概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0705",
@@ -14802,7 +15551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念705\n\nSE概念",
-    "slug": "se概念705"
+    "slug": "se概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0706",
@@ -14823,7 +15573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念706\n\nSE概念",
-    "slug": "se概念706"
+    "slug": "se概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0707",
@@ -14844,7 +15595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念707\n\nSE概念",
-    "slug": "se概念707"
+    "slug": "se概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0708",
@@ -14865,7 +15617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念708\n\nSE概念",
-    "slug": "se概念708"
+    "slug": "se概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0709",
@@ -14886,7 +15639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念709\n\nSE概念",
-    "slug": "se概念709"
+    "slug": "se概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0710",
@@ -14907,7 +15661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念710\n\nSE概念",
-    "slug": "se概念710"
+    "slug": "se概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0711",
@@ -14928,7 +15683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念711\n\nSE概念",
-    "slug": "se概念711"
+    "slug": "se概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0712",
@@ -14949,7 +15705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念712\n\nSE概念",
-    "slug": "se概念712"
+    "slug": "se概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0713",
@@ -14970,7 +15727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念713\n\nSE概念",
-    "slug": "se概念713"
+    "slug": "se概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0714",
@@ -14991,7 +15749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念714\n\nSE概念",
-    "slug": "se概念714"
+    "slug": "se概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0715",
@@ -15012,7 +15771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念715\n\nSE概念",
-    "slug": "se概念715"
+    "slug": "se概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0716",
@@ -15033,7 +15793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念716\n\nSE概念",
-    "slug": "se概念716"
+    "slug": "se概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0717",
@@ -15054,7 +15815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念717\n\nSE概念",
-    "slug": "se概念717"
+    "slug": "se概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0718",
@@ -15075,7 +15837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念718\n\nSE概念",
-    "slug": "se概念718"
+    "slug": "se概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0719",
@@ -15096,7 +15859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念719\n\nSE概念",
-    "slug": "se概念719"
+    "slug": "se概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0720",
@@ -15117,7 +15881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念720\n\nSE概念",
-    "slug": "se概念720"
+    "slug": "se概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0721",
@@ -15138,7 +15903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念721\n\nSE概念",
-    "slug": "se概念721"
+    "slug": "se概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0722",
@@ -15159,7 +15925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念722\n\nSE概念",
-    "slug": "se概念722"
+    "slug": "se概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0723",
@@ -15180,7 +15947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念723\n\nSE概念",
-    "slug": "se概念723"
+    "slug": "se概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0724",
@@ -15201,7 +15969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念724\n\nSE概念",
-    "slug": "se概念724"
+    "slug": "se概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0725",
@@ -15222,7 +15991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念725\n\nSE概念",
-    "slug": "se概念725"
+    "slug": "se概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0726",
@@ -15243,7 +16013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念726\n\nSE概念",
-    "slug": "se概念726"
+    "slug": "se概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0727",
@@ -15264,7 +16035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念727\n\nSE概念",
-    "slug": "se概念727"
+    "slug": "se概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0728",
@@ -15285,7 +16057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念728\n\nSE概念",
-    "slug": "se概念728"
+    "slug": "se概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0729",
@@ -15306,7 +16079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念729\n\nSE概念",
-    "slug": "se概念729"
+    "slug": "se概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0730",
@@ -15327,7 +16101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念730\n\nSE概念",
-    "slug": "se概念730"
+    "slug": "se概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0731",
@@ -15348,7 +16123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念731\n\nSE概念",
-    "slug": "se概念731"
+    "slug": "se概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0732",
@@ -15369,7 +16145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念732\n\nSE概念",
-    "slug": "se概念732"
+    "slug": "se概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0733",
@@ -15390,7 +16167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念733\n\nSE概念",
-    "slug": "se概念733"
+    "slug": "se概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0734",
@@ -15411,7 +16189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念734\n\nSE概念",
-    "slug": "se概念734"
+    "slug": "se概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0735",
@@ -15432,7 +16211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE概念735\n\nSE概念",
-    "slug": "se概念735"
+    "slug": "se概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0736",
@@ -15453,7 +16233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深736\n\nSE深入",
-    "slug": "se深736"
+    "slug": "se深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0737",
@@ -15474,7 +16255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深737\n\nSE深入",
-    "slug": "se深737"
+    "slug": "se深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0738",
@@ -15495,7 +16277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深738\n\nSE深入",
-    "slug": "se深738"
+    "slug": "se深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0739",
@@ -15516,7 +16299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深739\n\nSE深入",
-    "slug": "se深739"
+    "slug": "se深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0740",
@@ -15537,7 +16321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深740\n\nSE深入",
-    "slug": "se深740"
+    "slug": "se深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0741",
@@ -15558,7 +16343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深741\n\nSE深入",
-    "slug": "se深741"
+    "slug": "se深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0742",
@@ -15579,7 +16365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深742\n\nSE深入",
-    "slug": "se深742"
+    "slug": "se深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0743",
@@ -15600,7 +16387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深743\n\nSE深入",
-    "slug": "se深743"
+    "slug": "se深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0744",
@@ -15621,7 +16409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深744\n\nSE深入",
-    "slug": "se深744"
+    "slug": "se深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0745",
@@ -15642,7 +16431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深745\n\nSE深入",
-    "slug": "se深745"
+    "slug": "se深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0746",
@@ -15663,7 +16453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深746\n\nSE深入",
-    "slug": "se深746"
+    "slug": "se深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0747",
@@ -15684,7 +16475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深747\n\nSE深入",
-    "slug": "se深747"
+    "slug": "se深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0748",
@@ -15705,7 +16497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深748\n\nSE深入",
-    "slug": "se深748"
+    "slug": "se深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0749",
@@ -15726,7 +16519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深749\n\nSE深入",
-    "slug": "se深749"
+    "slug": "se深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0750",
@@ -15747,7 +16541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深750\n\nSE深入",
-    "slug": "se深750"
+    "slug": "se深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0751",
@@ -15768,7 +16563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深751\n\nSE深入",
-    "slug": "se深751"
+    "slug": "se深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0752",
@@ -15789,7 +16585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深752\n\nSE深入",
-    "slug": "se深752"
+    "slug": "se深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0753",
@@ -15810,7 +16607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深753\n\nSE深入",
-    "slug": "se深753"
+    "slug": "se深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0754",
@@ -15831,7 +16629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深754\n\nSE深入",
-    "slug": "se深754"
+    "slug": "se深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0755",
@@ -15852,7 +16651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深755\n\nSE深入",
-    "slug": "se深755"
+    "slug": "se深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0756",
@@ -15873,7 +16673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深756\n\nSE深入",
-    "slug": "se深756"
+    "slug": "se深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0757",
@@ -15894,7 +16695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深757\n\nSE深入",
-    "slug": "se深757"
+    "slug": "se深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0758",
@@ -15915,7 +16717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深758\n\nSE深入",
-    "slug": "se深758"
+    "slug": "se深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0759",
@@ -15936,7 +16739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深759\n\nSE深入",
-    "slug": "se深759"
+    "slug": "se深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0760",
@@ -15957,7 +16761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深760\n\nSE深入",
-    "slug": "se深760"
+    "slug": "se深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0761",
@@ -15978,7 +16783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深761\n\nSE深入",
-    "slug": "se深761"
+    "slug": "se深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0762",
@@ -15999,7 +16805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深762\n\nSE深入",
-    "slug": "se深762"
+    "slug": "se深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0763",
@@ -16020,7 +16827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深763\n\nSE深入",
-    "slug": "se深763"
+    "slug": "se深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0764",
@@ -16041,7 +16849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深764\n\nSE深入",
-    "slug": "se深764"
+    "slug": "se深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0765",
@@ -16062,7 +16871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深765\n\nSE深入",
-    "slug": "se深765"
+    "slug": "se深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0766",
@@ -16083,7 +16893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深766\n\nSE深入",
-    "slug": "se深766"
+    "slug": "se深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0767",
@@ -16104,7 +16915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深767\n\nSE深入",
-    "slug": "se深767"
+    "slug": "se深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0768",
@@ -16125,7 +16937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深768\n\nSE深入",
-    "slug": "se深768"
+    "slug": "se深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0769",
@@ -16146,7 +16959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深769\n\nSE深入",
-    "slug": "se深769"
+    "slug": "se深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0770",
@@ -16167,7 +16981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深770\n\nSE深入",
-    "slug": "se深770"
+    "slug": "se深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0771",
@@ -16188,7 +17003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深771\n\nSE深入",
-    "slug": "se深771"
+    "slug": "se深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0772",
@@ -16209,7 +17025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深772\n\nSE深入",
-    "slug": "se深772"
+    "slug": "se深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0773",
@@ -16230,7 +17047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深773\n\nSE深入",
-    "slug": "se深773"
+    "slug": "se深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0774",
@@ -16251,7 +17069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深774\n\nSE深入",
-    "slug": "se深774"
+    "slug": "se深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0775",
@@ -16272,7 +17091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深775\n\nSE深入",
-    "slug": "se深775"
+    "slug": "se深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0776",
@@ -16293,7 +17113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深776\n\nSE深入",
-    "slug": "se深776"
+    "slug": "se深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0777",
@@ -16314,7 +17135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深777\n\nSE深入",
-    "slug": "se深777"
+    "slug": "se深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0778",
@@ -16335,7 +17157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深778\n\nSE深入",
-    "slug": "se深778"
+    "slug": "se深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0779",
@@ -16356,7 +17179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深779\n\nSE深入",
-    "slug": "se深779"
+    "slug": "se深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0780",
@@ -16377,7 +17201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深780\n\nSE深入",
-    "slug": "se深780"
+    "slug": "se深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0781",
@@ -16398,7 +17223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深781\n\nSE深入",
-    "slug": "se深781"
+    "slug": "se深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0782",
@@ -16419,7 +17245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深782\n\nSE深入",
-    "slug": "se深782"
+    "slug": "se深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0783",
@@ -16440,7 +17267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深783\n\nSE深入",
-    "slug": "se深783"
+    "slug": "se深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0784",
@@ -16461,7 +17289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深784\n\nSE深入",
-    "slug": "se深784"
+    "slug": "se深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0785",
@@ -16482,7 +17311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深785\n\nSE深入",
-    "slug": "se深785"
+    "slug": "se深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0786",
@@ -16503,7 +17333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深786\n\nSE深入",
-    "slug": "se深786"
+    "slug": "se深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0787",
@@ -16524,7 +17355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深787\n\nSE深入",
-    "slug": "se深787"
+    "slug": "se深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0788",
@@ -16545,7 +17377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深788\n\nSE深入",
-    "slug": "se深788"
+    "slug": "se深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0789",
@@ -16566,7 +17399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深789\n\nSE深入",
-    "slug": "se深789"
+    "slug": "se深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0790",
@@ -16587,7 +17421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深790\n\nSE深入",
-    "slug": "se深790"
+    "slug": "se深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0791",
@@ -16608,7 +17443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深791\n\nSE深入",
-    "slug": "se深791"
+    "slug": "se深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0792",
@@ -16629,7 +17465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深792\n\nSE深入",
-    "slug": "se深792"
+    "slug": "se深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0793",
@@ -16650,7 +17487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深793\n\nSE深入",
-    "slug": "se深793"
+    "slug": "se深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0794",
@@ -16671,7 +17509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深794\n\nSE深入",
-    "slug": "se深794"
+    "slug": "se深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0795",
@@ -16692,7 +17531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深795\n\nSE深入",
-    "slug": "se深795"
+    "slug": "se深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0796",
@@ -16713,7 +17553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深796\n\nSE深入",
-    "slug": "se深796"
+    "slug": "se深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0797",
@@ -16734,7 +17575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深797\n\nSE深入",
-    "slug": "se深797"
+    "slug": "se深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0798",
@@ -16755,7 +17597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深798\n\nSE深入",
-    "slug": "se深798"
+    "slug": "se深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0799",
@@ -16776,7 +17619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深799\n\nSE深入",
-    "slug": "se深799"
+    "slug": "se深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0800",
@@ -16797,7 +17641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深800\n\nSE深入",
-    "slug": "se深800"
+    "slug": "se深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0801",
@@ -16818,7 +17663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深801\n\nSE深入",
-    "slug": "se深801"
+    "slug": "se深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0802",
@@ -16839,7 +17685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深802\n\nSE深入",
-    "slug": "se深802"
+    "slug": "se深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0803",
@@ -16860,7 +17707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深803\n\nSE深入",
-    "slug": "se深803"
+    "slug": "se深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0804",
@@ -16881,7 +17729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深804\n\nSE深入",
-    "slug": "se深804"
+    "slug": "se深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0805",
@@ -16902,7 +17751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深805\n\nSE深入",
-    "slug": "se深805"
+    "slug": "se深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0806",
@@ -16923,7 +17773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深806\n\nSE深入",
-    "slug": "se深806"
+    "slug": "se深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0807",
@@ -16944,7 +17795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深807\n\nSE深入",
-    "slug": "se深807"
+    "slug": "se深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0808",
@@ -16965,7 +17817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深808\n\nSE深入",
-    "slug": "se深808"
+    "slug": "se深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0809",
@@ -16986,7 +17839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深809\n\nSE深入",
-    "slug": "se深809"
+    "slug": "se深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0810",
@@ -17007,7 +17861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深810\n\nSE深入",
-    "slug": "se深810"
+    "slug": "se深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0811",
@@ -17028,7 +17883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深811\n\nSE深入",
-    "slug": "se深811"
+    "slug": "se深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0812",
@@ -17049,7 +17905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深812\n\nSE深入",
-    "slug": "se深812"
+    "slug": "se深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0813",
@@ -17070,7 +17927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深813\n\nSE深入",
-    "slug": "se深813"
+    "slug": "se深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0814",
@@ -17091,7 +17949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深814\n\nSE深入",
-    "slug": "se深814"
+    "slug": "se深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "se-kp-0815",
@@ -17112,6 +17971,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SE深815\n\nSE深入",
-    "slug": "se深815"
+    "slug": "se深815",
+    "editorialStatus": "draft"
   }
 ]

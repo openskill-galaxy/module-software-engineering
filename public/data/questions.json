@@ -5,14 +5,31 @@
     "type": "single",
     "stem": "关于瀑布模型（Waterfall Model），下列描述正确的是哪一项？",
     "options": [
-      { "key": "A", "text": "各阶段线性顺序推进，每个阶段结束需评审确认后才进入下一阶段" },
-      { "key": "B", "text": "以 2~4 周的迭代为单位持续交付可工作软件" },
-      { "key": "C", "text": "特别适合需求频繁变化、无法预先确定的项目" },
-      { "key": "D", "text": "不需要编写任何文档" }
+      {
+        "key": "A",
+        "text": "各阶段线性顺序推进，每个阶段结束需评审确认后才进入下一阶段"
+      },
+      {
+        "key": "B",
+        "text": "以 2~4 周的迭代为单位持续交付可工作软件"
+      },
+      {
+        "key": "C",
+        "text": "特别适合需求频繁变化、无法预先确定的项目"
+      },
+      {
+        "key": "D",
+        "text": "不需要编写任何文档"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "瀑布模型将开发划分为需求分析、设计、编码、测试、维护等阶段，像瀑布一样单向顺序流动，阶段间通过文档和评审衔接，适合需求明确稳定的项目。它的主要弱点恰恰是应对变更能力差、可工作软件出现太晚。B 描述的是敏捷迭代；C 正好与瀑布的适用场景相反；瀑布是典型的文档驱动模型，D 完全错误。",
-    "tags": ["软件过程模型", "瀑布模型"],
+    "tags": [
+      "软件过程模型",
+      "瀑布模型"
+    ],
     "difficulty": "easy",
     "chapter": "mod-software-engineering-c-1",
     "knowledge_points": [],
@@ -24,17 +41,36 @@
     "type": "single",
     "stem": "需求\"系统在正常负载下任何页面的响应时间不得超过 2 秒\"属于哪一类需求？",
     "options": [
-      { "key": "A", "text": "功能需求" },
-      { "key": "B", "text": "非功能需求" },
-      { "key": "C", "text": "业务流程需求" },
-      { "key": "D", "text": "用户界面原型" }
+      {
+        "key": "A",
+        "text": "功能需求"
+      },
+      {
+        "key": "B",
+        "text": "非功能需求"
+      },
+      {
+        "key": "C",
+        "text": "业务流程需求"
+      },
+      {
+        "key": "D",
+        "text": "用户界面原型"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "功能需求描述系统\"做什么\"（如用户可以下单、可以查询订单）；非功能需求描述系统\"做得怎么样\"，包括性能、可靠性、安全性、可维护性、可用性等质量属性。响应时间约束是典型的性能类非功能需求。非功能需求常被忽视，却往往决定架构设计的走向，是需求分析中必须显式捕获的内容。",
-    "tags": ["需求分析", "非功能需求"],
+    "tags": [
+      "需求分析",
+      "非功能需求"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-1",
+    "knowledge_points": [
+      "se-kp-0003"
+    ],
     "estimated_time": 2
   },
   {
@@ -43,17 +79,37 @@
     "type": "single",
     "stem": "在 UML 中，用于描述系统提供的功能以及外部参与者（Actor）与这些功能之间交互关系的图是哪一种？",
     "options": [
-      { "key": "A", "text": "类图" },
-      { "key": "B", "text": "用例图" },
-      { "key": "C", "text": "部署图" },
-      { "key": "D", "text": "组件图" }
+      {
+        "key": "A",
+        "text": "类图"
+      },
+      {
+        "key": "B",
+        "text": "用例图"
+      },
+      {
+        "key": "C",
+        "text": "部署图"
+      },
+      {
+        "key": "D",
+        "text": "组件图"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "用例图（Use Case Diagram）用椭圆表示用例（系统功能）、小人表示参与者，直观呈现\"谁使用系统做什么\"，是需求分析阶段沟通功能范围的核心工具。类图描述类的静态结构与关系；部署图描述软件到硬件节点的物理部署；组件图描述软件构件及其依赖，三者都不面向\"参与者-功能\"视角。",
-    "tags": ["UML", "用例图"],
+    "tags": [
+      "UML",
+      "用例图"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-software-engineering-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-1",
+    "knowledge_points": [
+      "se-kp-0004",
+      "se-kp-0005"
+    ],
     "estimated_time": 2
   },
   {
@@ -62,17 +118,37 @@
     "type": "single",
     "stem": "在 Scrum 框架中，团队与产品负责人一起从产品待办列表中挑选条目、确定本次迭代目标和迭代待办的会议是哪一个？",
     "options": [
-      { "key": "A", "text": "每日站会（Daily Scrum）" },
-      { "key": "B", "text": "Sprint 计划会（Sprint Planning）" },
-      { "key": "C", "text": "Sprint 评审会（Sprint Review）" },
-      { "key": "D", "text": "Sprint 回顾会（Sprint Retrospective）" }
+      {
+        "key": "A",
+        "text": "每日站会（Daily Scrum）"
+      },
+      {
+        "key": "B",
+        "text": "Sprint 计划会（Sprint Planning）"
+      },
+      {
+        "key": "C",
+        "text": "Sprint 评审会（Sprint Review）"
+      },
+      {
+        "key": "D",
+        "text": "Sprint 回顾会（Sprint Retrospective）"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "Sprint 计划会在每个迭代开始时召开，产出 Sprint 目标和 Sprint Backlog。每日站会是 15 分钟内同步进展与障碍；评审会在迭代末向干系人演示增量、收集反馈（面向产品）；回顾会则复盘过程与协作、寻找改进点（面向团队自身）。四个事件加上 Sprint 本身构成 Scrum 的五大事件。",
-    "tags": ["敏捷开发", "Scrum"],
+    "tags": [
+      "敏捷开发",
+      "Scrum"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-software-engineering-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-3",
+    "knowledge_points": [
+      "se-kp-0009",
+      "se-kp-0010"
+    ],
     "estimated_time": 2
   },
   {
@@ -81,17 +157,38 @@
     "type": "single",
     "stem": "在 UML 用例图中，\"提现\"用例执行时必须先执行\"身份验证\"用例（无条件的公共必经步骤）。两者之间应使用哪种关系建模？",
     "options": [
-      { "key": "A", "text": "extend（扩展）关系" },
-      { "key": "B", "text": "include（包含）关系" },
-      { "key": "C", "text": "泛化（继承）关系" },
-      { "key": "D", "text": "简单关联关系" }
+      {
+        "key": "A",
+        "text": "extend（扩展）关系"
+      },
+      {
+        "key": "B",
+        "text": "include（包含）关系"
+      },
+      {
+        "key": "C",
+        "text": "泛化（继承）关系"
+      },
+      {
+        "key": "D",
+        "text": "简单关联关系"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "include 表示基用例执行时必然调用被包含用例，用于抽取多个用例共享的公共步骤（如身份验证、日志记录），箭头从基用例指向被包含用例。extend 表示在特定条件下才插入的可选行为（如\"取款\"在余额不足时才触发\"打印余额不足提示\"）。判断口诀：必然发生用 include，条件可选用 extend。泛化表示用例间的一般-特殊关系。",
-    "tags": ["UML", "用例图", "include"],
+    "tags": [
+      "UML",
+      "用例图",
+      "include"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0004",
+      "se-kp-0005"
+    ],
     "estimated_time": 3
   },
   {
@@ -100,17 +197,38 @@
     "type": "single",
     "stem": "UML 类图中，\"订单\"与\"订单明细\"整体删除时部分必须随之删除（部分的生命周期完全依附于整体），这种整体-部分关系应建模为什么？",
     "options": [
-      { "key": "A", "text": "聚合（Aggregation，空心菱形）" },
-      { "key": "B", "text": "组合（Composition，实心菱形）" },
-      { "key": "C", "text": "依赖（Dependency，虚线箭头）" },
-      { "key": "D", "text": "实现（Realization）" }
+      {
+        "key": "A",
+        "text": "聚合（Aggregation，空心菱形）"
+      },
+      {
+        "key": "B",
+        "text": "组合（Composition，实心菱形）"
+      },
+      {
+        "key": "C",
+        "text": "依赖（Dependency，虚线箭头）"
+      },
+      {
+        "key": "D",
+        "text": "实现（Realization）"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "组合是强\"整体-部分\"关系：部分不能脱离整体独立存在，整体销毁则部分随之销毁（订单删除后订单明细毫无意义），画实心菱形。聚合是弱整体-部分关系，部分可独立存在或被共享（如\"部门-员工\"，部门撤销员工仍在），画空心菱形。依赖是临时使用关系（如方法参数），实现是类与接口之间的关系。",
-    "tags": ["UML", "类图", "组合聚合"],
+    "tags": [
+      "UML",
+      "类图",
+      "组合聚合"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-software-engineering-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-2",
+    "knowledge_points": [
+      "se-kp-0004",
+      "se-kp-0006"
+    ],
     "estimated_time": 3
   },
   {
@@ -119,16 +237,33 @@
     "type": "single",
     "stem": "模块化设计中，公认的最理想的内聚类型是哪一种？",
     "options": [
-      { "key": "A", "text": "偶然内聚（模块内各部分毫无关联）" },
-      { "key": "B", "text": "逻辑内聚（把逻辑上相似的功能塞进一个模块由标志区分）" },
-      { "key": "C", "text": "时间内聚（把同一时间执行的操作放在一起）" },
-      { "key": "D", "text": "功能内聚（模块内所有成分共同完成单一明确的功能）" }
+      {
+        "key": "A",
+        "text": "偶然内聚（模块内各部分毫无关联）"
+      },
+      {
+        "key": "B",
+        "text": "逻辑内聚（把逻辑上相似的功能塞进一个模块由标志区分）"
+      },
+      {
+        "key": "C",
+        "text": "时间内聚（把同一时间执行的操作放在一起）"
+      },
+      {
+        "key": "D",
+        "text": "功能内聚（模块内所有成分共同完成单一明确的功能）"
+      }
     ],
-    "answer": ["D"],
+    "answer": [
+      "D"
+    ],
     "explanation": "内聚从低到高大致为：偶然 < 逻辑 < 时间 < 过程 < 通信 < 顺序 < 功能内聚。功能内聚的模块只做一件事且把它做好，职责单一、易理解、易复用、易测试，是设计追求的目标，也与单一职责原则（SRP）一脉相承。整体设计原则是\"高内聚、低耦合\"：模块内部联系尽量紧密，模块之间联系尽量松散。",
-    "tags": ["模块化设计", "内聚"],
+    "tags": [
+      "模块化设计",
+      "内聚"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-software-engineering-c-1",
+    "chapter": "mod-software-engineering-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -138,17 +273,36 @@
     "type": "single",
     "stem": "下列哪一条是《敏捷宣言》中的原文价值观表述？",
     "options": [
-      { "key": "A", "text": "详尽的文档高于可工作的软件" },
-      { "key": "B", "text": "可工作的软件高于详尽的文档" },
-      { "key": "C", "text": "遵循计划高于响应变化" },
-      { "key": "D", "text": "合同谈判高于客户合作" }
+      {
+        "key": "A",
+        "text": "详尽的文档高于可工作的软件"
+      },
+      {
+        "key": "B",
+        "text": "可工作的软件高于详尽的文档"
+      },
+      {
+        "key": "C",
+        "text": "遵循计划高于响应变化"
+      },
+      {
+        "key": "D",
+        "text": "合同谈判高于客户合作"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "敏捷宣言四大价值观：个体和互动高于流程和工具；可工作的软件高于详尽的文档；客户合作高于合同谈判；响应变化高于遵循计划。A、C、D 都把方向说反了。注意宣言的补充说明：\"右项也有价值，但我们更重视左项\"——敏捷并非否定文档、计划和合同，而是强调价值优先级。",
-    "tags": ["敏捷开发", "敏捷宣言"],
+    "tags": [
+      "敏捷开发",
+      "敏捷宣言"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0009"
+    ],
     "estimated_time": 3
   },
   {
@@ -157,17 +311,36 @@
     "type": "single",
     "stem": "在 UML 中，强调对象之间按时间先后顺序进行消息交互（带生命线和激活条）的图是哪一种？",
     "options": [
-      { "key": "A", "text": "时序图（顺序图）" },
-      { "key": "B", "text": "类图" },
-      { "key": "C", "text": "用例图" },
-      { "key": "D", "text": "部署图" }
+      {
+        "key": "A",
+        "text": "时序图（顺序图）"
+      },
+      {
+        "key": "B",
+        "text": "类图"
+      },
+      {
+        "key": "C",
+        "text": "用例图"
+      },
+      {
+        "key": "D",
+        "text": "部署图"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "时序图（Sequence Diagram）纵轴表示时间自上而下流逝，每个对象有一条虚线生命线，对象间用带箭头的消息线表示调用与返回，激活条表示对象正在执行。它是描述一个用例场景内部交互细节的首选动态视图，常用于接口设计评审。类图是静态结构图，用例图描述功能范围，部署图描述物理部署，都不刻画时间顺序。",
-    "tags": ["UML", "时序图"],
+    "tags": [
+      "UML",
+      "时序图"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-software-engineering-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-2",
+    "knowledge_points": [
+      "se-kp-0004"
+    ],
     "estimated_time": 3
   },
   {
@@ -176,14 +349,31 @@
     "type": "single",
     "stem": "某项目用户只能描述大致想法、无法给出明确完整的需求，团队决定先快速构建一个可演示的简化版本让用户试用并反馈，再逐步明确需求。这种做法对应哪种过程模型？",
     "options": [
-      { "key": "A", "text": "瀑布模型" },
-      { "key": "B", "text": "原型模型" },
-      { "key": "C", "text": "V 模型" },
-      { "key": "D", "text": "大爆炸模型" }
+      {
+        "key": "A",
+        "text": "瀑布模型"
+      },
+      {
+        "key": "B",
+        "text": "原型模型"
+      },
+      {
+        "key": "C",
+        "text": "V 模型"
+      },
+      {
+        "key": "D",
+        "text": "大爆炸模型"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "原型模型通过快速构建可运行的原型帮助用户\"看到才知道要什么\"，用真实交互澄清和挖掘需求，特别适合需求模糊或多变的项目；原型可以被抛弃（抛弃型）或演化为最终系统（演化型）。瀑布和 V 模型都要求前期需求基本确定；\"大爆炸\"指无过程无计划的开发方式，不是规范模型。",
-    "tags": ["软件过程模型", "原型模型"],
+    "tags": [
+      "软件过程模型",
+      "原型模型"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-1",
     "knowledge_points": [],
@@ -195,17 +385,36 @@
     "type": "single",
     "stem": "项目管理中经典的\"三重约束（铁三角）\"指的是哪三个相互制约的要素？",
     "options": [
-      { "key": "A", "text": "范围、时间、成本" },
-      { "key": "B", "text": "人员、设备、场地" },
-      { "key": "C", "text": "编码、测试、部署" },
-      { "key": "D", "text": "需求、设计、维护" }
+      {
+        "key": "A",
+        "text": "范围、时间、成本"
+      },
+      {
+        "key": "B",
+        "text": "人员、设备、场地"
+      },
+      {
+        "key": "C",
+        "text": "编码、测试、部署"
+      },
+      {
+        "key": "D",
+        "text": "需求、设计、维护"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "铁三角指范围（Scope）、时间（Time）、成本（Cost），三者相互制约，共同决定质量：扩大范围而不加时间和预算，质量必然受损；压缩工期通常要加人（成本）或砍功能（范围）。项目经理的核心工作之一就是在三者间做显式权衡。著名的《人月神话》还指出：给进度落后的项目加人反而可能更慢（Brooks 定律），因为沟通成本随人数平方增长。",
-    "tags": ["项目管理", "铁三角"],
+    "tags": [
+      "项目管理",
+      "铁三角"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0011"
+    ],
     "estimated_time": 3
   },
   {
@@ -214,14 +423,31 @@
     "type": "single",
     "stem": "某程序的控制流图中包含 3 个判定（谓词）节点，按照 McCabe 圈复杂度的计算方法（V(G) = 判定节点数 + 1），该程序的圈复杂度是多少？",
     "options": [
-      { "key": "A", "text": "3" },
-      { "key": "B", "text": "4" },
-      { "key": "C", "text": "6" },
-      { "key": "D", "text": "8" }
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "McCabe 圈复杂度有三种等价算法：V(G) = 边数 − 节点数 + 2；V(G) = 判定节点数 + 1；V(G) = 平面图的封闭区域数 + 1。本题 3 个判定节点，V(G) = 3 + 1 = 4，意味着基本路径测试需要设计 4 条线性无关路径的用例。圈复杂度越高代码越难测试和维护，工程上常以 10 作为需要重构的警戒阈值。",
-    "tags": ["圈复杂度", "软件度量"],
+    "tags": [
+      "圈复杂度",
+      "软件度量"
+    ],
     "difficulty": "hard",
     "chapter": "mod-software-engineering-c-3",
     "knowledge_points": [],
@@ -233,17 +459,36 @@
     "type": "single",
     "stem": "关于微服务架构与单体架构的取舍，下列说法正确的是哪一项？",
     "options": [
-      { "key": "A", "text": "微服务将系统拆分为可独立部署的服务，提升团队自治与弹性伸缩能力，但引入分布式事务、服务治理与运维复杂度" },
-      { "key": "B", "text": "微服务架构在任何规模的项目中都优于单体架构" },
-      { "key": "C", "text": "单体架构无法进行模块化设计" },
-      { "key": "D", "text": "微服务之间共享同一个数据库是推荐的最佳实践" }
+      {
+        "key": "A",
+        "text": "微服务将系统拆分为可独立部署的服务，提升团队自治与弹性伸缩能力，但引入分布式事务、服务治理与运维复杂度"
+      },
+      {
+        "key": "B",
+        "text": "微服务架构在任何规模的项目中都优于单体架构"
+      },
+      {
+        "key": "C",
+        "text": "单体架构无法进行模块化设计"
+      },
+      {
+        "key": "D",
+        "text": "微服务之间共享同一个数据库是推荐的最佳实践"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "微服务的收益（独立部署、按需伸缩、技术栈自由、团队自治）与代价（网络调用不可靠、分布式事务与最终一致性、链路追踪、服务注册发现、更高运维门槛）并存，A 的表述完整客观。小团队小项目盲目上微服务是常见反模式，\"单体优先\"是被广泛认可的建议（B 错）；单体内部完全可以做良好的模块化分层（C 错）；共享数据库破坏服务边界与独立演进能力，公认是反模式，推荐每服务私有数据库（D 错）。",
-    "tags": ["架构设计", "微服务"],
+    "tags": [
+      "架构设计",
+      "微服务"
+    ],
     "difficulty": "hard",
     "chapter": "mod-software-engineering-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0008"
+    ],
     "estimated_time": 4
   },
   {
@@ -252,16 +497,33 @@
     "type": "single",
     "stem": "持续集成（CI）的核心实践是下列哪一项？",
     "options": [
-      { "key": "A", "text": "每个开发者长期在独立分支开发，项目结束前统一合并" },
-      { "key": "B", "text": "开发者频繁（每天至少一次）向主干集成代码，每次集成自动触发构建和测试" },
-      { "key": "C", "text": "只在正式发布前进行一次完整的手工构建" },
-      { "key": "D", "text": "由专人在每周五手工合并所有人的代码" }
+      {
+        "key": "A",
+        "text": "每个开发者长期在独立分支开发，项目结束前统一合并"
+      },
+      {
+        "key": "B",
+        "text": "开发者频繁（每天至少一次）向主干集成代码，每次集成自动触发构建和测试"
+      },
+      {
+        "key": "C",
+        "text": "只在正式发布前进行一次完整的手工构建"
+      },
+      {
+        "key": "D",
+        "text": "由专人在每周五手工合并所有人的代码"
+      }
     ],
-    "answer": ["B"],
+    "answer": [
+      "B"
+    ],
     "explanation": "CI 的要义是\"小步频繁集成 + 自动化验证\"：代码频繁合入主干，流水线自动编译、跑单元测试与静态检查，问题在数小时内暴露并修复，避免\"集成地狱\"。A、C、D 都是延迟集成的反模式——分支存活越久、合并越晚，冲突和缺陷积累越严重。CI 再向后延伸就是持续交付/持续部署（CD），让软件随时处于可发布状态。",
-    "tags": ["持续集成", "DevOps"],
+    "tags": [
+      "持续集成",
+      "DevOps"
+    ],
     "difficulty": "hard",
-    "chapter": "mod-software-engineering-c-2",
+    "chapter": "mod-software-engineering-c-3",
     "knowledge_points": [],
     "estimated_time": 4
   },
@@ -271,17 +533,38 @@
     "type": "multiple",
     "stem": "下列需求中，属于非功能需求的有哪些？",
     "options": [
-      { "key": "A", "text": "系统应支持 5000 用户同时在线且页面响应不超过 2 秒" },
-      { "key": "B", "text": "用户密码必须加密存储，连续 5 次登录失败锁定账户" },
-      { "key": "C", "text": "系统年可用性不低于 99.9%" },
-      { "key": "D", "text": "用户可以在购物车中添加、删除商品" }
+      {
+        "key": "A",
+        "text": "系统应支持 5000 用户同时在线且页面响应不超过 2 秒"
+      },
+      {
+        "key": "B",
+        "text": "用户密码必须加密存储，连续 5 次登录失败锁定账户"
+      },
+      {
+        "key": "C",
+        "text": "系统年可用性不低于 99.9%"
+      },
+      {
+        "key": "D",
+        "text": "用户可以在购物车中添加、删除商品"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "A 是性能需求（并发量与响应时间），B 是安全性需求，C 是可靠性/可用性需求，均属于描述质量属性的非功能需求。D 描述系统提供的具体业务功能（做什么），是典型的功能需求。区分技巧：功能需求回答\"系统能做什么\"，非功能需求回答\"系统做得多好、在什么约束下做\"。",
-    "tags": ["需求分析", "非功能需求"],
+    "tags": [
+      "需求分析",
+      "非功能需求"
+    ],
     "difficulty": "easy",
     "chapter": "mod-software-engineering-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0003"
+    ],
     "estimated_time": 3
   },
   {
@@ -290,17 +573,39 @@
     "type": "multiple",
     "stem": "Scrum 框架正式定义的角色包括下列哪些？",
     "options": [
-      { "key": "A", "text": "产品负责人（Product Owner）" },
-      { "key": "B", "text": "Scrum Master" },
-      { "key": "C", "text": "开发团队（Developers）" },
-      { "key": "D", "text": "项目经理（Project Manager）" }
+      {
+        "key": "A",
+        "text": "产品负责人（Product Owner）"
+      },
+      {
+        "key": "B",
+        "text": "Scrum Master"
+      },
+      {
+        "key": "C",
+        "text": "开发团队（Developers）"
+      },
+      {
+        "key": "D",
+        "text": "项目经理（Project Manager）"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "Scrum 只定义三个角色：产品负责人对产品价值和待办列表排序负责；Scrum Master 是服务型领导，负责移除障碍、维护 Scrum 规则；开发团队跨职能、自组织地完成增量交付。传统的\"项目经理\"不是 Scrum 角色（D 错），其职责被拆分吸收到三个角色中——这也是很多组织转型敏捷时最容易混淆的一点。",
-    "tags": ["敏捷开发", "Scrum"],
+    "tags": [
+      "敏捷开发",
+      "Scrum"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-software-engineering-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-software-engineering-c-3",
+    "knowledge_points": [
+      "se-kp-0009",
+      "se-kp-0010"
+    ],
     "estimated_time": 3
   },
   {
@@ -309,17 +614,37 @@
     "type": "multiple",
     "stem": "下列 UML 图中，属于行为（动态）图的有哪些？",
     "options": [
-      { "key": "A", "text": "时序图" },
-      { "key": "B", "text": "活动图" },
-      { "key": "C", "text": "状态机图" },
-      { "key": "D", "text": "类图" }
+      {
+        "key": "A",
+        "text": "时序图"
+      },
+      {
+        "key": "B",
+        "text": "活动图"
+      },
+      {
+        "key": "C",
+        "text": "状态机图"
+      },
+      {
+        "key": "D",
+        "text": "类图"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "UML 图分两大类：结构（静态）图描述系统组成——类图、对象图、组件图、部署图、包图；行为（动态）图描述系统随时间的变化——用例图、时序图（A）、活动图（B，建模业务流程与并行分支）、状态机图（C，建模单个对象的状态迁移）、通信图、交互概览图。类图是最典型的静态结构图（D 错）。",
-    "tags": ["UML"],
+    "tags": [
+      "UML"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0004"
+    ],
     "estimated_time": 3
   },
   {
@@ -328,16 +653,35 @@
     "type": "multiple",
     "stem": "下列哪些做法有助于降低模块之间的耦合度？",
     "options": [
-      { "key": "A", "text": "模块之间只通过明确定义的接口通信" },
-      { "key": "B", "text": "依赖抽象接口而非具体实现（依赖倒置/依赖注入）" },
-      { "key": "C", "text": "减少全局变量，避免模块通过公共数据区隐式耦合" },
-      { "key": "D", "text": "允许模块直接读写另一个模块的内部数据结构" }
+      {
+        "key": "A",
+        "text": "模块之间只通过明确定义的接口通信"
+      },
+      {
+        "key": "B",
+        "text": "依赖抽象接口而非具体实现（依赖倒置/依赖注入）"
+      },
+      {
+        "key": "C",
+        "text": "减少全局变量，避免模块通过公共数据区隐式耦合"
+      },
+      {
+        "key": "D",
+        "text": "允许模块直接读写另一个模块的内部数据结构"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "接口通信（A）把耦合限制在契约层面，实现可自由演化；依赖抽象（B）使高层模块不随底层实现变动，是依赖倒置原则的应用；消除全局变量（C）避免公共耦合——多个模块读写同一全局数据会造成隐蔽的相互影响。D 是最恶劣的内容耦合：一个模块伸手进另一个模块的内部，任何内部改动都会波及对方，与信息隐藏原则背道而驰。",
-    "tags": ["耦合", "模块化设计"],
+    "tags": [
+      "耦合",
+      "模块化设计"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-software-engineering-c-3",
+    "chapter": "mod-software-engineering-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   },
@@ -347,9 +691,14 @@
     "type": "judge",
     "stem": "瀑布模型允许开发过程中随时返回任意早期阶段、随意变更需求，因此特别适合需求不明确的项目。",
     "options": [],
-    "answer": ["F"],
+    "answer": [
+      "F"
+    ],
     "explanation": "错误。瀑布模型恰恰以\"阶段线性推进、前一阶段冻结后再进入下一阶段\"为特征，回溯变更的代价高昂——需求错误若到测试阶段才发现，修复成本可放大数十倍。因此瀑布适合需求明确、稳定、技术成熟的项目；需求不明确的项目应选择原型模型、迭代/增量模型或敏捷方法。",
-    "tags": ["软件过程模型", "瀑布模型"],
+    "tags": [
+      "软件过程模型",
+      "瀑布模型"
+    ],
     "difficulty": "easy",
     "chapter": "mod-software-engineering-c-1",
     "knowledge_points": [],
@@ -361,12 +710,19 @@
     "type": "judge",
     "stem": "在软件的整个生命周期中，维护阶段的成本通常占总成本的一半以上。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。大量统计表明软件维护成本通常占生命周期总成本的 50%~70% 甚至更高，包括改正性维护（修 Bug）、适应性维护（适配新环境）、完善性维护（增强功能，占比最大）和预防性维护（重构）。这正是软件工程强调可读性、文档、模块化和自动化测试的经济学依据——前期多投入设计质量，换取后期维护成本的大幅下降。",
-    "tags": ["软件维护", "软件生命周期"],
+    "tags": [
+      "软件维护",
+      "软件生命周期"
+    ],
     "difficulty": "easy",
     "chapter": "mod-software-engineering-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0002"
+    ],
     "estimated_time": 1
   },
   {
@@ -375,12 +731,19 @@
     "type": "judge",
     "stem": "敏捷开发提倡\"可工作的软件高于详尽的文档\"，意思是敏捷团队不需要编写任何文档。",
     "options": [],
-    "answer": ["F"],
+    "answer": [
+      "F"
+    ],
     "explanation": "错误。敏捷宣言明确补充：\"右项也有价值，但我们更重视左项\"——它反对的是为文档而文档的官僚做法，不是取消文档。敏捷团队仍需要恰到好处的文档：用户故事与验收标准、架构决策记录（ADR）、API 文档、README 等。正确的度量是\"文档是否对交付价值有帮助\"，而不是有或无。",
-    "tags": ["敏捷开发", "文档"],
+    "tags": [
+      "敏捷开发",
+      "文档"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0009"
+    ],
     "estimated_time": 1
   },
   {
@@ -389,12 +752,21 @@
     "type": "judge",
     "stem": "UML 类图的组合（Composition）关系中，部分对象的生命周期依赖于整体对象，整体销毁时部分也随之销毁。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。组合（实心菱形）是强整体-部分关系：部分专属于一个整体、不可共享，整体消亡则部分消亡，如\"房间\"随\"房子\"拆除而消失、\"订单明细\"随\"订单\"删除而删除。与之对照，聚合（空心菱形）中部分可独立存在或被多个整体共享，如员工不随部门撤销而消失。生命周期是否绑定是区分两者的判据。",
-    "tags": ["UML", "类图", "组合聚合"],
+    "tags": [
+      "UML",
+      "类图",
+      "组合聚合"
+    ],
     "difficulty": "medium",
     "chapter": "mod-software-engineering-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "se-kp-0004",
+      "se-kp-0006"
+    ],
     "estimated_time": 1
   },
   {
@@ -403,9 +775,15 @@
     "type": "short",
     "stem": "模块化设计追求\"高 X、低耦合\"，其中 X 指模块内部各成分联系的紧密程度。X 是什么？",
     "options": [],
-    "answer": ["内聚|高内聚|内聚性"],
+    "answer": [
+      "内聚|高内聚|内聚性"
+    ],
     "explanation": "答案是内聚（高内聚、低耦合）。内聚衡量模块内部各元素为完成同一职责而聚合的紧密程度，越高越好，最理想的是功能内聚；耦合衡量模块之间相互依赖的程度，越低越好，最应避免内容耦合。这一原则贯穿从结构化设计到面向对象设计（单一职责原则）再到微服务划分的所有层面。",
-    "tags": ["内聚", "耦合", "模块化设计"],
+    "tags": [
+      "内聚",
+      "耦合",
+      "模块化设计"
+    ],
     "difficulty": "easy",
     "chapter": "mod-software-engineering-c-2",
     "knowledge_points": [],
@@ -417,9 +795,14 @@
     "type": "short",
     "stem": "某程序的控制流图共有 10 条边、8 个节点，根据 McCabe 公式 V(G) = E − N + 2，该程序的圈复杂度是多少？（填一个数字）",
     "options": [],
-    "answer": ["4"],
+    "answer": [
+      "4"
+    ],
     "explanation": "V(G) = E − N + 2 = 10 − 8 + 2 = 4。圈复杂度等于控制流图中线性无关路径的条数，也是基本路径测试法所需的最少用例数。它还可以用\"判定节点数 + 1\"快速计算。圈复杂度是衡量代码可测试性与可维护性的经典度量，超过 10 通常提示函数过于复杂、应当拆分重构。",
-    "tags": ["圈复杂度", "软件度量"],
+    "tags": [
+      "圈复杂度",
+      "软件度量"
+    ],
     "difficulty": "hard",
     "chapter": "mod-software-engineering-c-3",
     "knowledge_points": [],

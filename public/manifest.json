@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "软件工程与项目管理",
+  "name": "OpenSkill Galaxy — 软件工程与项目管理",
+  "description": "面向软件工程学生开发者和团队协作者的软件生命周期需求分析用例建模UML架构设计敏捷开发项目管理质量保障文档写作与项目交付训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-software-engineering/",
+  "scope": "/module-software-engineering/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }
